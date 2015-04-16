@@ -2,41 +2,19 @@
 HED version: 2.01 
 
 
- 
-
-
 '''Syntax'''  
-
-
- 
-
 
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
 
-
- 
-
-
 !# start hed 
-
-
- 
-
 
 '''Event ''' 
 
-
- 
-
-
 * Category <nowiki>{required, requireChild, position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
-
 
 ** Initial context <nowiki>[The purpose is to set the starting context for the experiment --- and if there is no initial context event---this information would be stored as a dataset tag]</nowiki> 
 
-
 ** Participant response <nowiki> [The purpose of this event was to record the state or response of a participant. Note: participant actions may occur in other kinds of events, such as the experimenter records a terrain change as an event and the participant happens to be walking. In this case the event category would be Environmental. In contrast, if the participant started walking in response to an instruction or to some other stimulus, the event would be recorded as Participant response]</nowiki> 
-
 
 ** Technical error <nowiki> [Experimenters forgot to turn on something or the cord snagged and something may be wrong with the data]</nowiki> 
 
