@@ -182,7 +182,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Pseudo-character <nowiki> [Alphabet-like but not really]</nowiki>
 *** Letter <nowiki> [Authograph or valid letters and numbers such as A or 5]</nowiki>
 **** <nowiki># {takesValue}</nowiki>
-** Composite <nowiki>[Has multiple of the above on it 
+** Composite <nowiki>[Has multiple of the above on it</nowiki>
 * Natural scene
 ** Arial
 *** Satellite
@@ -313,7 +313,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *:* <nowiki># {takesValue} [location label</nowiki>]
 ** Screen <nowiki>[Specify displacements from each subnode in pixels, degrees or meters. Specify units such as Attribute/Location/Screen/Top/12 px]</nowiki>
 *** Center
-**** <nowiki># {takesValue, isNumeric, unitClass=angle, unitClass=physicalLength, unitClass=pixels}<nowiki>
+**** <nowiki># {takesValue, isNumeric, unitClass=angle, unitClass=physicalLength, unitClass=pixels}</nowiki>
 *** Top <nowiki>[You can combine Attribute/Location/Top and Attribute/Location/Left to designate UpperLeft and so on]</nowiki>
 **** <nowiki># {takesValue, isNumeric, unitClass=angle, unitClass=physicalLength, unitClass=pixels}</nowiki>
 *** Bottom
@@ -375,8 +375,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** <nowiki># {takesValue, isNumeric, unitClass=angle} [In degrees or other units of angle]</nowiki>
 * Item count <nowiki>{requireChild} [Number of items for example when there are 3 cars and they are identified as a single item]</nowiki>
 ** <nowiki># {takesValue, isNumeric} [Numeric value of number of items #]</nowiki>
-** <nowiki>&lt;=# {takesValue, isNumeric} [Number of items less than or equal to #]</nowiki>
-** <nowiki>&gt;=# {takesValue, isNumeric} [Number of items  more than or equal to #]</nowiki>
+** <nowiki><=# {takesValue, isNumeric} [Number of items less than or equal to #]</nowiki>
+** <nowiki>>=# {takesValue, isNumeric} [Number of items  more than or equal to #]</nowiki>
 * Auditory <nowiki>{requireChild}</nowiki>
 ** Frequency <nowiki>{requireChild}</nowiki>
 *** <nowiki># {takesValue, isNumeric, unitClass=frequency} [In HZ]</nowiki>
@@ -391,7 +391,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Up-down Separated <nowiki>[Stimuli presented both at the top and the bottom of fovea]</nowiki>
 *** <nowiki># {takesValue, isNumeric, unitClass=angle} [Angle of separation in degrees by default]</nowiki>
 ** Bilateral <nowiki>[For bilateral visual field stimulus presentations]</nowiki>
-*** <nowiki># {takesValue, isNumeric, unitClass=angle} [Angle of separation in degrees by default
+*** <nowiki># {takesValue, isNumeric, unitClass=angle} [Angle of separation in degrees by default] </nowiki>
 ** Motion
 *** Down   
 **** <nowiki># {takesValue, isNumeric, unitClass=velocity} [e.g. 3 degrees-per-second]</nowiki>
@@ -494,7 +494,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Acceleration
 *** <nowiki># {takesValue, isNumeric, unitClass=acceleration} [Numeric value with default units of m-per-s2] </nowiki>
 ** Jerk
-*** <nowiki># {takesValue, isNumeric, unitClass=jerk} [Numeric value with default units of m-per-s3]
+*** <nowiki># {takesValue, isNumeric, unitClass=jerk} [Numeric value with default units of m-per-s3] </nowiki>
 ** Constrained <nowiki>[For example a path cannot cross some region]</nowiki>
 * File <nowiki>{requireChild} [File attributes]</nowiki>
 ** Name
@@ -839,9 +839,9 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Distance <nowiki>[Assuming static subject]</nowiki>
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Distance from subject eyes to the presentation screen for 30 cm from subject eyes to the monitor]</nowiki>
 ** Width resolution 
-*** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels]
+*** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels] </nowiki>
 ** Height resolution
-*** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels ]
+*** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels ]</nowiki>
 ** Width 
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} </nowiki><nowiki>[in meters]</nowiki>
 ** Height
