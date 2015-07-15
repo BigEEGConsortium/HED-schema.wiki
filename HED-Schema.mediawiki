@@ -1,14 +1,14 @@
-HED version: 2.02 
-
+HED version: 2.021 
+ 
 '''Syntax'''  
-
+ 
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
-
+ 
 !# start hed 
-
+ 
 '''Event ''' 
-
-* Category <nowiki>{required, requireChild, position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
+ 
+* Category <nowiki>{required, requireChild, predicateType=passThrough,position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
 ** Initial context <nowiki>[The purpose is to set the starting context for the experiment --- and if there is no initial context event---this information would be stored as a dataset tag]</nowiki> 
 ** Participant response <nowiki> [The purpose of this event was to record the state or response of a participant. Note: participant actions may occur in other kinds of events, such as the experimenter records a terrain change as an event and the participant happens to be walking. In this case the event category would be Environmental. In contrast, if the participant started walking in response to an instruction or to some other stimulus, the event would be recorded as Participant response]</nowiki> 
 ** Technical error <nowiki> [Experimenters forgot to turn on something or the cord snagged and something may be wrong with the data]</nowiki> 
@@ -30,6 +30,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** Rest 
 **** Count 
 **** Walk 
+***** Faster 
+***** Slower 
 **** Move 
 ***** Upper torso 
 ***** Lower torso 
@@ -82,28 +84,28 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Setup 
 **** Parameters 
 ***** <nowiki># {takesValue} [Experiment parameters in some a string. Do not used quotes.]</nowiki> 
-
-
-
-* Sequence group ID <nowiki>[A number or string label that uniquely identifies a group of events associated with each other such as an answer to a question that is possibly interleaved by other events.]</nowiki> 
+ 
+ 
+ 
+* Sequence group ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies a group of events associated with each other such as an answer to a question that is possibly interleaved by other events.]</nowiki> 
 ** <nowiki># {takesValue} [ID of the group] </nowiki> 
-* Duration <nowiki>{requireChild} [An offset that is implicit after duration time passed from the onset]</nowiki> 
+* Duration <nowiki>{requireChild, predicateType=propertyOf} [An offset that is implicit after duration time passed from the onset]</nowiki> 
 ** <nowiki># {takesValue, isNumeric, unitClass=time}</nowiki> 
-* Description <nowiki>{requireChild, required, unique, position=3}[Same as HED 1.0 description for human-readable text]</nowiki> 
+* Description <nowiki>{requireChild, required, unique, predicateType=propertyOf, position=3}[Same as HED 1.0 description for human-readable text]</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
-* Label <nowiki>{requireChild, required, unique, position=0} [A label for the event that is less than 20 characters. For example /Label/Accept button. Please note that the information under this tag is primarily not for use in the analysis and is provided for the convenience in referring to events in the context of a single study. Please use Custom tag to define custom event hierarchies. Please do not mention the words Onset or Offset in the label. These should only be placed in Attribute/Onset  and Attribute/Offset.  Software automatically generates a final label with (onset) or (offset) in parentheses added to the original label. This makes it easier to automatically find onsets and offsets for the same event.]</nowiki> 
+* Label <nowiki>{requireChild, required, unique, predicateType=propertyOf, position=0} [A label for the event that is less than 20 characters. For example /Label/Accept button. Please note that the information under this tag is primarily not for use in the analysis and is provided for the convenience in referring to events in the context of a single study. Please use Custom tag to define custom event hierarchies. Please do not mention the words Onset or Offset in the label. These should only be placed in Attribute/Onset  and Attribute/Offset.  Software automatically generates a final label with (onset) or (offset) in parentheses added to the original label. This makes it easier to automatically find onsets and offsets for the same event.]</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
-* Long name <nowiki>requireChild, unique, position=2} [A long name for the event that could be over 100 characters and could contain characters like vertical bars as separators. Long names are used for cases when one wants to encode a lot of information in a single string such as  Scenario | VehiclePassing | TravelLaneBLocked | Onset].</nowiki> 
+* Long name <nowiki>requireChild, unique, predicateType=propertyOf, position=2} [A long name for the event that could be over 100 characters and could contain characters like vertical bars as separators. Long names are used for cases when one wants to encode a lot of information in a single string such as  Scenario | VehiclePassing | TravelLaneBLocked | Onset].</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
-
-
+ 
+ 
 '''Item ''' 
-
-* ID <nowiki>{requireChild} [Optional] </nowiki> 
+ 
+* ID <nowiki>{requireChild, predicateType=propertyOf} [Optional] </nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
 ** Local <nowiki> [For IDs with local scope --- that is IDs only defined in the scope of a single event. The local ID 5 in events 1 and 2 may refer to two different objects. The global IDs  directly under ID/ tag refer to the same object through the whole experiment]</nowiki> 
 *** <nowiki># {takesValue</nowiki>} 
-* Group ID <nowiki>{requireChild} [Optional]</nowiki> 
+* Group ID <nowiki>{requireChild, predicateType=propertyOf} [Optional]</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
 * Object <nowiki> {extensionAllowed} [Visually discernable objects. This item excludes sounds that are Items but not objects]</nowiki> 
 ** Vehicle 
@@ -116,8 +118,9 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Aircraft 
 **** Airplane 
 **** Helicopter 
-** Person 
+** Person {extensionAllowed} 
 *** Pedestrian 
+*** Cyclist 
 *** Mother-child 
 *** Experimenter 
 ** Animal 
@@ -129,13 +132,14 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Building 
 ** Food 
 *** Water 
+** Clothing <nowiki>{extensionAllowed}</nowiki> 
+*** Personal [clothing that is on the body of the subject] 
 ** Road sign 
 ** Barrel 
 ** Cone 
 ** Speedometer 
-** Construction zone 
-*** <nowiki>[Extend here]</nowiki> 
-** 3D shape <nowiki>{extensionAllowed}]</nowiki> 
+** Construction zone <nowiki>{extensionAllowed}</nowiki> 
+** 3D shape <nowiki>{extensionAllowed}</nowiki> 
 ** Sphere 
 ** Box 
 *** Cube 
@@ -149,9 +153,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Gabor patch 
 ** Cross <nowiki>[By default a vertical-horizontal cross. For a rotated cross add Attribute/Object orientation/Rotated/ tag]</nowiki> 
 ** Single point 
-** Clock face <nowiki>[Used to study things like hemispheric neglect. The tag is related to the clock-drawing-test]</nowiki> 
+** Clock face <nowiki>{extensionAllowed}[Used to study things like hemispheric neglect. The tag is related to the clock-drawing-test]</nowiki> 
 *** <nowiki># {takesValue, unitClass=time} [Hour:min]</nowiki> 
-*** <nowiki>[Extend here]</nowiki> 
 * Pattern <nowiki>{extensionAllowed}</nowiki> 
 ** Checkerboard 
 ** Abstract 
@@ -194,9 +197,11 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * IAPS <nowiki>[International Affective Picture System]  </nowiki> 
 * IADS <nowiki> [International Affective Digital Sounds]</nowiki> 
 * SAM <nowiki> [The Self-Assessment Manikin]</nowiki> 
-
+ 
+ 
+ 
 '''Sensory presentation <nowiki>[Object manifestation]</nowiki>''' 
-
+ 
 * Auditory <nowiki>[Sound]</nowiki> 
 ** Nameable 
 ** Cash register  
@@ -258,12 +263,13 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ***** Steady state 
 *** Real-world 
 *** LED <nowiki>[Stimulus is turning on/off one or a few LEDs]</nowiki> 
-
-
+ 
+ 
+ 
 '''Attribute ''' {requireChild} 
-
-* Object side <nowiki>{requireChild} [Could be the left or right side of a person or a vehicle]</nowiki> 
-** Reference object ID {requireChild} <nowiki>[place object ID after this]</nowiki> 
+ 
+* Object side <nowiki>{requireChild} [Could be the left or  right side of a person or a vehicle]</nowiki> 
+** Reference object ID {requireChild} <nowiki>[Place object ID after this]</nowiki> 
 *** # {takesValue} 
 ** Right 
 ** Left 
@@ -512,11 +518,11 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** <nowiki>Same Person [Item such as a cup belonging to the participant]</nowiki> 
 * Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki> 
-
-
-
+ 
+ 
+ 
 '''Action '''<nowiki>[May or may not be associated with a prior stimulus and can be extended]</nowiki> 
-
+ 
 * Type <nowiki>{requireChild, extensionAllowed}</nowiki> 
 ** Involuntary <nowiki>[Like sneezing or tripping on something or hiccuping]</nowiki> 
 *** Hiccup 
@@ -524,7 +530,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Sneeze 
 *** Stumble <nowiki>[Temporary and involuntary loss of balance]</nowiki> 
 *** Fall 
-*** <nowiki>Tether Jerk [when a tether attached to the subject is stuck/snagged and forces the participant to involuntary accommodate/react to it]</nowiki> 
+*** Tether Jerk <nowiki>[When a tether attached to the subject is stuck/snagged and forces the participant to involuntary accommodate/react to it]</nowiki> 
 *** Clear Throat 
 *** Hum 
 *** Yawn 
@@ -602,12 +608,13 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Open mouth 
 ** Whistle 
 ** Read 
-
-
+ 
+ 
+ 
 '''Participant''' 
-
+ 
 * ID <nowiki>{requireChild} [If not given assume 1]</nowiki> 
-** <nowiki># takesValue, isNumeric} [Numeric value of an ID]</nowiki> 
+** <nowiki># {takesValue, isNumeric} [Numeric value of an ID]</nowiki> 
 * Role <nowiki> {requireChild, extensionAllowed} [The role of the participant associated with the event such as leader is placed at a lower level for example Participant/Role/Leader] </nowiki> 
 ** Leader 
 ** Follower 
@@ -626,7 +633,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** Low 
 **** Medium 
 **** High 
-**** <nowiki># {takesValue, isNumeric, unitClass=currency} [absolute monetary values in some currency, for example $1, or the ratio of the reward to the maximum possible (3 of max 10 becomes 0.3), or number of Points]</nowiki> 
+**** <nowiki># {takesValue, isNumeric, unitClass=currency} [Absolute monetary values in some currency, for example $1, or the ratio of the reward to the maximum possible (3 of max 10 becomes 0.3), or number of Points]</nowiki> 
 *** Error 
 **** Self originated 
 **** Other originated 
@@ -672,7 +679,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** To self <nowiki>[Default]</nowiki> 
 **** To other <nowiki>[Observed feedback to another person such as in a social paradigm]</nowiki> 
 **** Deterministic <nowiki>[Feedback has a fixed relationship to what happened before]</nowiki> 
-**** Stochastic <nowiki>[Feeback is non-deterministic and does not have fixed relationship with what has happened before in the experiment]</nowiki> 
+**** Stochastic <nowiki>[Feedback is non-deterministic and does not have fixed relationship with what has happened before in the experiment]</nowiki> 
 **** False feedback <nowiki>[Feedback that was not honest for example as in feedback of correct on an incorrect response or vice versa]</nowiki> 
 ***** Negative <nowiki> [Negative feedback was provided when it was not deserved]</nowiki> 
 ***** Positive <nowiki>[Positive feedback was provided when it was not deserved]</nowiki> 
@@ -693,6 +700,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Acupuncture 
 *** Eye puff 
 *** Swab <nowiki>[Mouth swab]</nowiki> 
+** Vestibular 
+*** Shaking [being shaken or jerked around] 
 ** Pain 
 *** Heat 
 *** Cold 
@@ -796,12 +805,12 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Excited 
 *** Neutral 
  
- 
 '''Custom  '''  <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
-
-
+ 
+ 
+ 
 '''Experiment context '''   <nowiki>{requireChild, extensionAllowed} [Describes the context of the whole experiment or large portions of it and also includes tags that are common across all events]</nowiki> 
-
+ 
 * <nowiki># {takesValue} [Add common tags across all stimuli/ and/or responses here if all experimental events share /State/Drowsy, you can place it here instead of tagging each event individually ]</nowiki> 
 * With chin rest 
 * Sitting 
@@ -827,7 +836,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Gravel 
 *** Downhill 
 *** Uphill 
-
+ 
 * Motion platform <nowiki> [Subject is on a motion platform such as one that produces simulated car movements]</nowiki> 
 * Fixed screen 
 ** Distance <nowiki>[Assuming static subject]</nowiki> 
@@ -842,15 +851,17 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Default units are meters]</nowiki> 
 * Real world 
 * Virtual world 
-
-
+ 
+ 
+ 
 '''HED  '''  <nowiki> {requireChild} [Hierarchical Event Descriptor]</nowiki> 
-
+ 
 * <nowiki># {takesValue, isNumeric} [HED specification version number: normally there is no need to specify the version number in the HED string since it will be matched by default to the most recent compliant version, but this tag can be used to specify the exact HED version the HED string was based on.]</nowiki> 
-
-
+ 
+ 
+ 
 '''Paradigm ''' <nowiki>{requireChild, extensionAllowed}</nowiki>   
-
+ 
 * Action imitation task 
 * Action observation paradigm 
 * Action observation task 
@@ -1065,49 +1076,95 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * Risky gains task 
 * Rivermead behavioural memory test 
 * <nowiki>[extend here]</nowiki> 
-
-
-
-'''Unit Classes''' 
-
+ 
+ 
+ 
+'''Unit classes''' 
+ 
 * acceleration 
 ** m-per-s2 
 * currency 
-** dollars, $ 
+** dollars 
+** $ 
 **points 
 **fraction 
 * angle 
-** degrees, degree, radian, radians 
+** degrees 
+** degree 
+** radian 
+** radians 
 * frequency 
-** Hz, mHz , Hertz, kHz 
+** Hz 
+** mHz 
+** Hertz 
+** kHz 
 * intensity 
 ** dB 
 * jerk 
 ** m-per-s3 
 * luminousIntensity 
-** candela, cd 
+** candela 
+** cd 
 * memorySize 
-** mb, kb, gb, tb 
+** mb 
+** kb 
+** gb 
+** tb 
 * physicalLength 
-** m, cm, km, mm, feet, foot, meter, meters, mile, miles 
+** m 
+** cm 
+** km 
+** mm 
+** feet 
+** foot 
+** meter 
+** meters 
+** mile 
+** miles 
 * pixels 
-** pixels, px, pixel 
+** pixels 
+** px 
+** pixel 
 * speed 
-** m-per-s,  mph,  kph,   cm-per-s 
+** m-per-s 
+** mph 
+** kph 
+** cm-per-s 
 * time 
-** s, second, seconds, hour:min, day, days, ms, milliseconds, minute, minutes, hour, hours 
+** s 
+** second 
+** seconds 
+** hour:min 
+** day 
+** days 
+** ms 
+** milliseconds 
+** minute 
+** minutes 
+** hour 
+** hours 
 * area 
-**m2, cm2, km2, pixels2, px2, pixel2, mm2 
+**m2 
+** cm2 
+** km2 
+** pixels2 
+** px2 
+** pixel2 
+** mm2 
 * volume 
-** m3, cm3, mm3, km3 
+** m3 
+** cm3 
+** mm3 
+** km3 
 !# end hed 
-
+ 
 '''Attribute Definitions:''' 
-
+ 
 * requireChild - One of its descendants must be chosen to tag an event  
 * takesValue - The tag name is the "#" character, and this character will be replaced with the user's input. The input is a string.  
 * isNumeric -  The tag name is the "#" character, and this character will be replaced with the user's input. The input is numerical.  
 *  required - Shown at the top of the events view in the order given by the position attribute. Checked for at the end if the user chooses "done". 
 * recommended - Shown below the required tags in the events view in the order given by the position attribute. 
 * position - Used to specify the order of the required and recommended tags (compared separately from each other). It expects an integer and the order can start at 0 or 1; it just checks for comparison. Required or recommended tags without this attribute (or with negative position) will be shown after the others. 
-* unique - Only one of this tag or its descendants can be used within a single tag group or event. 
+* unique - Only one of this tag or its descendants can be used within a single tag group or event.  
+* predicateType - One of propertyOf, subclassOf, passThrough -- used to facilitate mapping to OWL or RDF. 
