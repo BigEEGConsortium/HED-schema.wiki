@@ -195,7 +195,6 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * SAM <nowiki> [The Self-Assessment Manikin]</nowiki> 
 
 
- 
 '''Sensory presentation <nowiki>[Object manifestation]</nowiki>''' 
 * Auditory <nowiki>[Sound]</nowiki> 
 ** Nameable 
@@ -824,7 +823,6 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Gravel 
 *** Downhill 
 *** Uphill 
- 
 * Motion platform <nowiki> [Subject is on a motion platform such as one that produces simulated car movements]</nowiki> 
 * Fixed screen 
 ** Distance <nowiki>[Assuming static subject]</nowiki> 
