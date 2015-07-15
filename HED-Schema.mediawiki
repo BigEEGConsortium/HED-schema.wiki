@@ -1,13 +1,13 @@
 HED version: 2.021 
- 
+
 '''Syntax'''  
- 
+
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
- 
+
 !# start hed 
- 
+
 '''Event ''' 
- 
+
 * Category <nowiki>{required, requireChild, predicateType=passThrough,position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
 ** Initial context <nowiki>[The purpose is to set the starting context for the experiment --- and if there is no initial context event---this information would be stored as a dataset tag]</nowiki> 
 ** Participant response <nowiki> [The purpose of this event was to record the state or response of a participant. Note: participant actions may occur in other kinds of events, such as the experimenter records a terrain change as an event and the participant happens to be walking. In this case the event category would be Environmental. In contrast, if the participant started walking in response to an instruction or to some other stimulus, the event would be recorded as Participant response]</nowiki> 
@@ -95,7 +95,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * Long name <nowiki>requireChild, unique, predicateType=propertyOf, position=2} [A long name for the event that could be over 100 characters and could contain characters like vertical bars as separators. Long names are used for cases when one wants to encode a lot of information in a single string such as  Scenario | VehiclePassing | TravelLaneBLocked | Onset].</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
 
- 
+
 '''Item ''' 
 * ID <nowiki>{requireChild, predicateType=propertyOf} [Optional] </nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
@@ -193,11 +193,10 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * IAPS <nowiki>[International Affective Picture System]  </nowiki> 
 * IADS <nowiki> [International Affective Digital Sounds]</nowiki> 
 * SAM <nowiki> [The Self-Assessment Manikin]</nowiki> 
- 
- 
+
+
  
 '''Sensory presentation <nowiki>[Object manifestation]</nowiki>''' 
- 
 * Auditory <nowiki>[Sound]</nowiki> 
 ** Nameable 
 ** Cash register  
@@ -512,7 +511,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** <nowiki>Same Person [Item such as a cup belonging to the participant]</nowiki> 
 * Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki> 
- 
+
 
 '''Action '''<nowiki>[May or may not be associated with a prior stimulus and can be extended]</nowiki> 
 * Type <nowiki>{requireChild, extensionAllowed}</nowiki> 
@@ -600,8 +599,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Open mouth 
 ** Whistle 
 ** Read 
-  
- 
+
+
 '''Participant''' 
 * ID <nowiki>{requireChild} [If not given assume 1]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Numeric value of an ID]</nowiki> 
@@ -795,10 +794,11 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Excited 
 *** Neutral 
 
+
 '''Custom  '''  <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
- 
+
+
 '''Experiment context '''   <nowiki>{requireChild, extensionAllowed} [Describes the context of the whole experiment or large portions of it and also includes tags that are common across all events]</nowiki> 
- 
 * <nowiki># {takesValue} [Add common tags across all stimuli/ and/or responses here if all experimental events share /State/Drowsy, you can place it here instead of tagging each event individually ]</nowiki> 
 * With chin rest 
 * Sitting 
@@ -839,16 +839,13 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Default units are meters]</nowiki> 
 * Real world 
 * Virtual world 
- 
- 
- 
+
+
 '''HED  '''  <nowiki> {requireChild} [Hierarchical Event Descriptor]</nowiki> 
- 
 * <nowiki># {takesValue, isNumeric} [HED specification version number: normally there is no need to specify the version number in the HED string since it will be matched by default to the most recent compliant version, but this tag can be used to specify the exact HED version the HED string was based on.]</nowiki> 
 
 
 '''Paradigm ''' <nowiki>{requireChild, extensionAllowed}</nowiki>   
- 
 * Action imitation task 
 * Action observation paradigm 
 * Action observation task 
@@ -1064,9 +1061,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * Rivermead behavioural memory test 
 * <nowiki>[extend here]</nowiki> 
 
- 
-'''Unit classes''' 
 
+'''Unit classes''' 
 * acceleration 
 ** m-per-s2 
 * currency 
@@ -1145,7 +1141,6 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 !# end hed 
  
 '''Attribute Definitions:''' 
- 
 * requireChild - One of its descendants must be chosen to tag an event  
 * takesValue - The tag name is the "#" character, and this character will be replaced with the user's input. The input is a string.  
 * isNumeric -  The tag name is the "#" character, and this character will be replaced with the user's input. The input is numerical.  
