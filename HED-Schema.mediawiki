@@ -5,7 +5,7 @@ HED version: 2.025
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
 
 !# start hed 
- 
+
 '''Event ''' 
 * Category <nowiki>{required, requireChild, predicateType=passThrough, position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
 ** Initial context <nowiki>[The purpose is to set the starting context for the experiment --- and if there is no initial context event---this information would be stored as a dataset tag]</nowiki> 
@@ -93,7 +93,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** <nowiki># {takesValue}</nowiki> 
 * Long name <nowiki>requireChild, unique, predicateType=propertyOf, position=2} [A long name for the event that could be over 100 characters and could contain characters like vertical bars as separators. Long names are used for cases when one wants to encode a lot of information in a single string such as  Scenario | VehiclePassing | TravelLaneBLocked | Onset].</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
- 
+
 '''Item ''' 
 * ID <nowiki>{requireChild, predicateType=propertyOf} [Optional] </nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
@@ -518,7 +518,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** Same person <nowiki>[Item such as a cup belonging to the participant]</nowiki> 
 * Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki> 
- 
+
 '''Action '''<nowiki>[May or may not be associated with a prior stimulus and can be extended]</nowiki> 
 * Type <nowiki>{requireChild, extensionAllowed,predicateType=passThrough}</nowiki> 
 ** Involuntary <nowiki>[Like sneezing or tripping on something or hiccuping]</nowiki> 
@@ -806,7 +806,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Drowsy 
 *** Excited 
 *** Neutral 
- 
+
 '''Custom  '''  <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
 
 '''Experiment context '''   <nowiki>{requireChild, extensionAllowed} [Describes the context of the whole experiment or large portions of it and also includes tags that are common across all events]</nowiki> 
@@ -1148,6 +1148,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** mm3 
 ** km3 
 !# end hed 
+
 
 '''Attribute Definitions:''' 
 * requireChild  <nowiki>[One of its descendants must be chosen to tag an event.]</nowiki> 
