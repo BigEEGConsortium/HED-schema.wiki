@@ -4,7 +4,7 @@ HED version: 2.025
 
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
 
-!# start hed 
+<!-- start hed -->
 
 '''Event ''' 
 * Category <nowiki>{required, requireChild, predicateType=passThrough, position=1} [This is meant to designate the reason this event was recorded] </nowiki> 
@@ -1147,7 +1147,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** cm3 
 ** mm3 
 ** km3 
-!# end hed 
+<!-- end hed -->
 
 
 '''Attribute Definitions:''' 
