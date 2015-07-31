@@ -103,7 +103,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** <nowiki># {takesValue}</nowiki> 
 * Object <nowiki> {extensionAllowed} [Visually discernable objects. This item excludes sounds that are Items but not objects]</nowiki> 
 ** Vehicle 
-*** Bike 
+*** Bicycle
 *** Car 
 *** Truck 
 *** Cart 
