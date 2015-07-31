@@ -228,11 +228,12 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 *** Machine 
 *** Vehicle 
 **** Horn 
-**** Airplane 
+**** Aircraft 
+***** Airplane 
+***** Helicopter
 **** Train 
 **** Cart 
 **** Car alarm
-**** Helicopter 
 **** Car 
 **** Bicycle 
 ** Nonverbal vocal 
