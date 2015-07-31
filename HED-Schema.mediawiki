@@ -1,4 +1,4 @@
-HED version: 2.025 
+HED version: 2.026 
 
 '''Syntax'''  
 
@@ -231,7 +231,10 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** Airplane 
 **** Train 
 **** Cart 
-**** Car alarm 
+**** Car alarm
+**** Helicopter 
+**** Car 
+**** Bicycle 
 ** Nonverbal vocal 
 *** Emotional 
 **** Crying 
