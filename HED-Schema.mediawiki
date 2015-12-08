@@ -1,4 +1,4 @@
-HED version: 2.026 
+HED version: 2.027 
 
 '''Syntax'''  
 
@@ -58,9 +58,9 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ***** <nowiki># {takesValue} [Permutation number/code used for permuted experiment parts]</nowiki> 
 **** Experiment <nowiki>[Use Attribute/Onset and Attribute/Offset  to indicate start and end of the experiment]</nowiki> 
 **** Block <nowiki>[Each block has the same general context and contains several trials -- use Attribute/Onset and Attribute/Offset to specify start and end]</nowiki> 
-***** <nowiki># {takesValue, isNumeric} [Block number]</nowiki> 
+***** <nowiki># {takesValue} [Block number or identifier]</nowiki> 
 **** Trial <nowiki>[Use Attribute/Onset and Attribute/Offset to specify start and end]</nowiki> 
-***** <nowiki># {takesValue, isNumeric} [Trial number]</nowiki> 
+***** <nowiki># {takesValue} [Trial number or identifier]</nowiki>
 **** Pause <nowiki>[Use Attribute/Onset and Attribute/Offset to specify start and end]</nowiki> 
 *** Task  
 **** <nowiki># {takesValue} [Label here]</nowiki> 
