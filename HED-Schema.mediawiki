@@ -1,4 +1,4 @@
-HED version: 2.028
+HED version: 2.1
 
 '''Syntax''' 
 
@@ -525,99 +525,98 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki>
 
 '''Action '''<nowiki>[May or may not be associated with a prior stimulus and can be extended]</nowiki>
-* Type <nowiki>{requireChild, extensionAllowed,predicateType=passThrough}</nowiki>
-** Involuntary <nowiki>[Like sneezing or tripping on something or hiccuping]</nowiki>
-*** Hiccup
-*** Cough
-*** Sneeze
-*** Stumble <nowiki>[Temporary and involuntary loss of balance]</nowiki>
-*** Fall
-*** Tether Jerk <nowiki>[When a tether attached to the subject is stuck/snagged and forces the participant to involuntary accommodate/react to it]</nowiki>
-*** Clear Throat
-*** Yawn
-*** Sniffle
-*** Burp
-*** Drop <nowiki>[For example something  drops from subject’s hand]</nowiki>
-** Button press <nowiki>{extensionAllowed}</nowiki>
-*** Touch screen
-*** Keyboard
-*** Mouse
-*** Joystick
-** Button hold <nowiki>[Press a button and keep it pressed]</nowiki>
-** Button release
-** Cross boundary
-*** Arrive
-*** Depart
-** Speech
-** Hum
-** Eye saccade <nowiki> [Use Attribute/Peak for the middle of saccade and Attribute/Onset for the start of a saccade]</nowiki>
-** Eye fixation
-** Eye blink
-** Eye close <nowiki>[Close eyes and keep closed for more than approximately 0.1 s]</nowiki>
-** <nowiki>Eye open [Open eyes and keep open for more than approximately 0.1 s]</nowiki>
-** Turn <nowiki>[Change in direction of movement or orientation. This includes both turn during movement on a path and also rotations such as head turns]</nowiki>
-** Point
-** Push
-** Grab
-** Tap <nowiki>[When there is nothing to be pressed for example like tapping a finger on a chair surface to follow a rhythm]</nowiki>
-** Lift
-** Reach <nowiki>[Requires a goal such as reaching to touch a button or to grab something. Stretching your body does not count as reach.]</nowiki>
-*** To Grab
-*** To Touch
-** Course correction <nowiki>[Change the direction of a reach in the middle to adjust for a moving target.]</nowiki>
-** Stretch <nowiki>[Stretch your body such as when you wake up]</nowiki>
-** Bend
-**Deep breath
-** Laugh
-** Sigh
-** Groan
-** Scratch
-** Switch attention 
-*** Intramodal <nowiki>[In the same modality but with a change in details  such as changing from paying attention to red dots and instead of blue dots]</nowiki>
+* Involuntary <nowiki>[Like sneezing or tripping on something or hiccuping]</nowiki>
+** Hiccup
+** Cough
+** Sneeze
+** Stumble <nowiki>[Temporary and involuntary loss of balance]</nowiki>
+** Fall
+** Tether Jerk <nowiki>[When a tether attached to the subject is stuck/snagged and forces the participant to involuntary accommodate/react to it]</nowiki>
+** Clear Throat
+** Yawn
+** Sniffle
+** Burp
+** Drop <nowiki>[For example something  drops from subject’s hand]</nowiki>
+* Button press <nowiki>{extensionAllowed}</nowiki>
+** Touch screen
+** Keyboard
+** Mouse
+** Joystick
+* Button hold <nowiki>[Press a button and keep it pressed]</nowiki>
+* Button release
+* Cross boundary
+** Arrive
+** Depart
+* Speech
+* Hum
+* Eye saccade <nowiki> [Use Attribute/Peak for the middle of saccade and Attribute/Onset for the start of a saccade]</nowiki>
+* Eye fixation
+* Eye blink
+* Eye close <nowiki>[Close eyes and keep closed for more than approximately 0.1 s]</nowiki>
+* <nowiki>Eye open [Open eyes and keep open for more than approximately 0.1 s]</nowiki>
+* Turn <nowiki>[Change in direction of movement or orientation. This includes both turn during movement on a path and also rotations such as head turns]</nowiki>
+* Point
+* Push
+* Grab
+* Tap <nowiki>[When there is nothing to be pressed for example like tapping a finger on a chair surface to follow a rhythm]</nowiki>
+* Lift
+* Reach <nowiki>[Requires a goal such as reaching to touch a button or to grab something. Stretching your body does not count as reach.]</nowiki>
+** To Grab
+** To Touch
+* Course correction <nowiki>[Change the direction of a reach in the middle to adjust for a moving target.]</nowiki>
+* Stretch <nowiki>[Stretch your body such as when you wake up]</nowiki>
+* Bend
+*Deep breath
+* Laugh
+* Sigh
+* Groan
+* Scratch
+* Switch attention 
+** Intramodal <nowiki>[In the same modality but with a change in details  such as changing from paying attention to red dots and instead of blue dots]</nowiki>
+*** Visual
+*** Auditory
+*** Tactile
+*** Taste 
+*** Smell
+** Intermodal <nowiki>[Between modalities such as changing from audio to visual]</nowiki>
+*** From modality
 **** Visual
 **** Auditory
 **** Tactile
 **** Taste 
 **** Smell
-*** Intermodal <nowiki>[Between modalities such as changing from audio to visual]</nowiki>
-**** From modality
-***** Visual
-***** Auditory
-***** Tactile
-***** Taste 
-***** Smell
-**** To modality
-***** Visual
-***** Auditory
-***** Tactile
-***** Taste 
-***** Smell
-** Walk
-*** Stride <nowiki>[Use onset and offset attributes to indicate different walking stride stages]</nowiki>
-*** Faster <nowiki>[increasing the speed of walking]</nowiki>
-*** Slower <nowiki>[decreasing the speed of walking]</nowiki>
-** Control vehicle <nowiki>[Controlling an object that you are aboard]</nowiki>
-*** Drive <nowiki>[Driving a vehicle such as a car]</nowiki>
-**** Correct <nowiki>[Correct for a perturbation]</nowiki>
-**** Near miss
-**** Collide
-*** Stop <nowiki>[Brake a car]</nowiki>
-*** Pilot <nowiki>[Pilot a vehicle such as an airplane]</nowiki>
-** Teleoperate <nowiki>[Control an object that you are not aboard]</nowiki>
-** Allow <nowiki>[Allow access to something such as allowing a car to pass]</nowiki>
-** Deny <nowiki> [Deny access to something such as preventing someone to pass]</nowiki>
-** Step around
-** Step over
-** Step on
-** Swallow
-** Turn
-** Flex
-** Evade
-** Shrug
-** Dance
-** Open mouth
-** Whistle
-** Read
+*** To modality
+**** Visual
+**** Auditory
+**** Tactile
+**** Taste 
+**** Smell
+* Walk
+** Stride <nowiki>[Use onset and offset attributes to indicate different walking stride stages]</nowiki>
+** Faster <nowiki>[increasing the speed of walking]</nowiki>
+** Slower <nowiki>[decreasing the speed of walking]</nowiki>
+* Control vehicle <nowiki>[Controlling an object that you are aboard]</nowiki>
+** Drive <nowiki>[Driving a vehicle such as a car]</nowiki>
+*** Correct <nowiki>[Correct for a perturbation]</nowiki>
+*** Near miss
+*** Collide
+** Stop <nowiki>[Brake a car]</nowiki>
+** Pilot <nowiki>[Pilot a vehicle such as an airplane]</nowiki>
+* Teleoperate <nowiki>[Control an object that you are not aboard]</nowiki>
+* Allow <nowiki>[Allow access to something such as allowing a car to pass]</nowiki>
+* Deny <nowiki> [Deny access to something such as preventing someone to pass]</nowiki>
+* Step around
+* Step over
+* Step on
+* Swallow
+* Turn
+* Flex
+* Evade
+* Shrug
+* Dance
+* Open mouth
+* Whistle
+* Read
 
 '''Participant''' <nowiki>{predicateType=passThrough}</nowiki>
 * ID <nowiki>{requireChild, predicateType=propertyOf} [If not given assume 1]</nowiki>
