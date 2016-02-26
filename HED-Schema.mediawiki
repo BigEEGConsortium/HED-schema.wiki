@@ -1,11 +1,11 @@
 HED version: 2.2 
  
 Changelog 
-2/25/2016:  
-Removed /Participant/Effect/Cognitive/Oddball/Three stimuli/Target 
-Moved Non-target from under Expected to the same level as Target, this is because in Three stimuli oddball paradigm the Non-targets are oddballs and hence not expected. 
-Note: user are encouraged to add Expected and Oddball tags when tagging targets and non-targets 
-Added Presentation fraction 
+* 2/25/2016:  
+** Removed /Participant/Effect/Cognitive/Oddball/Three stimuli/Target 
+** Moved Non-target from under Expected to the same level as Target, this is because in Three stimuli oddball paradigm the Non-targets are oddballs and hence not expected. 
+** Note: user are encouraged to add Expected and Oddball tags when tagging targets and non-targets 
+** Added Presentation fraction 
 '''Syntax'''  
  
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
