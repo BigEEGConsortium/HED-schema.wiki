@@ -668,7 +668,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** Button pressing for target 
 **** Button pressing for all 
 *** Target <nowiki>[Something the subject is looking for]</nowiki> 
-*** Non-target [Make sure to tag Expected if the Non-target is frequent] 
+*** Non-target <nowiki>[Make sure to tag Expected if the Non-target is frequent] </nowiki>
 *** Novel <nowiki>[Genuinely novel such as an event occurring once or so per experiment]</nowiki> 
 *** Expected <nowiki>[Of low information value, for example frequent Non-targets in an RSVP paradigm]</nowiki> 
 **** Standard 
