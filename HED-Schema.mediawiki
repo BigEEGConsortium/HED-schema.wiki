@@ -501,7 +501,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 * Supraliminal <nowiki>[By default this is assumed about each stimulus]</nowiki> 
 * Liminal <nowiki>[At the 75%-25% perception threshold]</nowiki> 
 * Probability <nowiki> [Use to specify the level of certainty]</nowiki> 
-* Presentation fraction [the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets]  
+* Presentation fraction <nowiki>[the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
 ** <nowiki># {takesValue, isNumeric}</nowiki> 
 * Path <nowiki>{requireChild}</nowiki> 
 ** Velocity  <nowiki>[Use Attribute/Onset or Attribute/Offset to specify onset or offset]</nowiki> 
