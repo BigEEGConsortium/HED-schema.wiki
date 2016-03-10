@@ -1,6 +1,7 @@
-HED version: 2.2 
-
+HED version: 2.3 
+ 
 Changelog 
+* 3/10/2016: Added Non-informative under Cognitive/Feedback 
 * 2/25/2016:  
 ** Removed /Participant/Effect/Cognitive/Oddball/Three stimuli/Target 
 ** Moved Non-target from under Expected to the same level as Target, this is because in Three stimuli oddball paradigm the Non-targets are oddballs and hence not expected. 
@@ -9,6 +10,7 @@ Changelog
 '''Syntax'''  
 
 HED tags can only be separated by commas. Use semicolons (;) instead of commas in event descriptions since otherwise extra commas could confuse HED parsers.  
+From version 2.2, HED adheres to http://semver.org/ versioning. 
 
 !# start hed 
 
@@ -668,7 +670,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 **** Button pressing for target 
 **** Button pressing for all 
 *** Target <nowiki>[Something the subject is looking for]</nowiki> 
-*** Non-target <nowiki>[Make sure to tag Expected if the Non-target is frequent] </nowiki>
+*** Non-target <nowiki>[Make sure to tag Expected if the Non-target is frequent] </nowiki> 
 *** Novel <nowiki>[Genuinely novel such as an event occurring once or so per experiment]</nowiki> 
 *** Expected <nowiki>[Of low information value, for example frequent Non-targets in an RSVP paradigm]</nowiki> 
 **** Standard 
@@ -683,7 +685,8 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ***** Asynchronous <nowiki> [When a mouse click sound happens with significant delay which give could the person a strange feeling. Or if in a movie the sound of the explosion is heard before it appears visually.] </nowiki> 
 *** Feedback 
 **** Correct <nowiki>[Confirm something went well and last action was correct]</nowiki> 
-**** Incorrect  
+**** Incorrect  <nowiki>Confirm something went wrong and last action was incorrect</nowiki> 
+**** Non-informative <nowiki>Feedback that provides no information in regards to correct, incorrect, etc.</nowiki> 
 **** Expected <nowiki> [Feedback was expected as in a positive feedback after a response that was expected to be correct.]</nowiki> 
 **** Unexpected <nowiki>[Feedback was unexpected as when positive feedback was received when response was expected to be incorrect.]</nowiki> 
 **** On accuracy <nowiki>[Feedback was provided by evaluating response accuracy]</nowiki> 
@@ -1158,7 +1161,7 @@ HED tags can only be separated by commas. Use semicolons (;) instead of commas i
 ** mm3 
 ** km3 
 !# end hed 
-
+ 
 '''Attribute Definitions:''' 
 * requireChild  <nowiki>[One of its descendants must be chosen to tag an event.]</nowiki> 
 * takesValue <nowiki>[The tag name is the "#" character, and this character will be replaced with the user's input. The input is a string.] </nowiki> 
