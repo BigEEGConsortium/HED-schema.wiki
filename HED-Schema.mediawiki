@@ -3,7 +3,7 @@ HED version: 2.3
 Changelog 
 * 3/10/2016:  
 ** Added Non-informative under Cognitive/Feedback 
- ** Added Cue under Cognitive 
+** Added Cue under Cognitive 
 * 2/25/2016:  
 ** Removed /Participant/Effect/Cognitive/Oddball/Three stimuli/Target 
 ** Moved Non-target from under Expected to the same level as Target, this is because in Three stimuli oddball paradigm the Non-targets are oddballs and hence not expected. 
