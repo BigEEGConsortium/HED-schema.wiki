@@ -1,7 +1,9 @@
 HED version: 2.3 
- 
+
 Changelog 
-* 3/10/2016: Added Non-informative under Cognitive/Feedback 
+* 3/10/2016:  
+** Added Non-informative under Cognitive/Feedback 
+ ** Added Cue under Cognitive 
 * 2/25/2016:  
 ** Removed /Participant/Effect/Cognitive/Oddball/Three stimuli/Target 
 ** Moved Non-target from under Expected to the same level as Target, this is because in Three stimuli oddball paradigm the Non-targets are oddballs and hence not expected. 
@@ -101,7 +103,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** <nowiki># {takesValue}</nowiki> 
 * Long name <nowiki>{requireChild, unique, predicateType=propertyOf, position=2} [A long name for the event that could be over 100 characters and could contain characters like vertical bars as separators. Long names are used for cases when one wants to encode a lot of information in a single string such as  Scenario | VehiclePassing | TravelLaneBLocked | Onset].</nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
-
+ 
 '''Item ''' 
 * ID <nowiki>{requireChild, predicateType=propertyOf} [Optional] </nowiki> 
 ** <nowiki># {takesValue}</nowiki> 
@@ -698,6 +700,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 **** False feedback <nowiki>[Feedback that was not honest for example as in feedback of correct on an incorrect response or vice versa]</nowiki> 
 ***** Negative <nowiki> [Negative feedback was provided when it was not deserved]</nowiki> 
 ***** Positive <nowiki>[Positive feedback was provided when it was not deserved]</nowiki> 
+*** Cue <nowiki>An indicator of a future event, e.g. a sound cue that in 2-5 seconds a perturbation in driving will occur.</nowiki> 
 ** Visual 
 *** Foveal 
 *** Peripheral     
@@ -1161,7 +1164,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** mm3 
 ** km3 
 !# end hed 
- 
+
 '''Attribute Definitions:''' 
 * requireChild  <nowiki>[One of its descendants must be chosen to tag an event.]</nowiki> 
 * takesValue <nowiki>[The tag name is the "#" character, and this character will be replaced with the user's input. The input is a string.] </nowiki> 
