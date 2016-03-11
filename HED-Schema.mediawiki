@@ -687,8 +687,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ***** Asynchronous <nowiki> [When a mouse click sound happens with significant delay which give could the person a strange feeling. Or if in a movie the sound of the explosion is heard before it appears visually.] </nowiki> 
 *** Feedback 
 **** Correct <nowiki>[Confirm something went well and last action was correct]</nowiki> 
-**** Incorrect  <nowiki>Confirm something went wrong and last action was incorrect</nowiki> 
-**** Non-informative <nowiki>Feedback that provides no information in regards to correct, incorrect, etc.</nowiki> 
+**** Incorrect  <nowiki>[Confirm something went wrong and last action was incorrect]</nowiki> 
+**** Non-informative <nowiki>[Feedback that provides no information in regards to correct, incorrect, etc.]</nowiki> 
 **** Expected <nowiki> [Feedback was expected as in a positive feedback after a response that was expected to be correct.]</nowiki> 
 **** Unexpected <nowiki>[Feedback was unexpected as when positive feedback was received when response was expected to be incorrect.]</nowiki> 
 **** On accuracy <nowiki>[Feedback was provided by evaluating response accuracy]</nowiki> 
