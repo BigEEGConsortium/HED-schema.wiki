@@ -700,7 +700,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 **** False feedback <nowiki>[Feedback that was not honest for example as in feedback of correct on an incorrect response or vice versa]</nowiki> 
 ***** Negative <nowiki> [Negative feedback was provided when it was not deserved]</nowiki> 
 ***** Positive <nowiki>[Positive feedback was provided when it was not deserved]</nowiki> 
-*** Cue <nowiki>[An indicator of a future event, e.g. a sound cue that in 2-5 seconds a perturbation in driving will occur.]</nowiki> 
+*** Cue <nowiki>[An indicator of a future event, e.g. a sound cue that in 2-5 seconds a perturbation in driving will occur. Use (... Attribute/Cue ~ [hed tags for the event to follow, or main aspect of the event to follow]) syntax. ]</nowiki> 
 ** Visual 
 *** Foveal 
 *** Peripheral     
