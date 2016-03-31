@@ -1,6 +1,7 @@
-HED version: 2.3 
+HED version: 2.3.1 
 
-Changelog 
+Changelog
+* 3/31/2016: Added constant and variable delays under Participant/Effect/Cognitive/Cue.
 * 3/10/2016:  
 ** Added Non-informative under Cognitive/Feedback 
 ** Added Cue under Cognitive 
