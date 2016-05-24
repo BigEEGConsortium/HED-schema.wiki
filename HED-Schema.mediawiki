@@ -1,7 +1,7 @@
-HED version: 2.3.2
+HED version: 2.3.1
 
 Changelog
-* 5/23/2016: added a numerical value child node under Attribute/Probability
+* 5/23/2016: Added more description to Attribute/Probability, allowing text values like 'low' and 'high'  in addition to numerical values between 0 and 1.
 * 3/31/2016: Added constant and variable delays under Participant/Effect/Cognitive/Cue.
 * 3/10/2016:  
 ** Added Non-informative under Cognitive/Feedback 
@@ -506,8 +506,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Backward 
 * Supraliminal <nowiki>[By default this is assumed about each stimulus]</nowiki> 
 * Liminal <nowiki>[At the 75%-25% perception threshold]</nowiki> 
-* Probability <nowiki> [Use to specify the level of certainty]</nowiki> 
-** <nowiki># {takesValue, isNumeric}</nowiki> 
+* Probability <nowiki> [Use to specify the level of certainty. Use either numerical values as the child node or 'low', 'high', etc.]</nowiki> 
 * Presentation fraction <nowiki>[the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
 ** <nowiki># {takesValue, isNumeric}</nowiki> 
 * Path <nowiki>{requireChild}</nowiki> 
