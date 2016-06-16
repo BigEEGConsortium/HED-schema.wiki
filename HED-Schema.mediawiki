@@ -1,6 +1,7 @@
-HED version: 2.3.1
+HED version: 2.3.2
 
 Changelog
+* 6/16/2016: Added sleep stages.
 * 5/23/2016: Added more description to Attribute/Probability, allowing text values like 'low' and 'high'  in addition to numerical values between 0 and 1.
 * 3/31/2016: Added constant and variable delays under Participant/Effect/Cognitive/Cue.
 * 3/10/2016:  
@@ -762,7 +763,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Level of consciousness <nowiki>{requireChild}</nowiki> 
 *** Awake 
 *** Drowsy 
-*** Sleep 
+*** Sleep
+**** Stage <nowiki>{requireChild}</nowiki>
+***** <nowiki># {takesValue} [a number between 1 to 4, or 'REM']</nowiki>   
 *** Drunk 
 *** Anesthesia 
 *** Locked-in 
