@@ -1,7 +1,7 @@
 HED version: 2.3.3
 
 Changelog
-* 6/22/2016: Added Attribute/Temporal uncertainty tag and required child for Presentation fraction
+* 6/22/2016: Added Attribute/Temporal uncertainty tag along with its child nodes. Also required a child for Attribute/Presentation fraction tag.
 * 6/16/2016: Added sleep stages.
 * 5/23/2016: Added more description to Attribute/Probability, allowing text values like 'low' and 'high'  in addition to numerical values between 0 and 1.
 * 3/31/2016: Added constant and variable delays under Participant/Effect/Cognitive/Cue.
@@ -510,8 +510,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Liminal <nowiki>[At the 75%-25% perception threshold]</nowiki> 
 * Probability <nowiki> [Use to specify the level of certainty about the occurrence of the event. Use either numerical values as the child node or 'low', 'high', etc.]</nowiki> 
 * Temporal uncertainty <nowiki> {requireChild} [Use to specify the amount of uncertainty in the timing of the event. Please notice that this is quite different from the Attribute Probability tag which relates to the occurrence of event and can be interpretative as the integral of probability density across a distribution whose shape (temporal extent) is specified by Attribute/Temporal uncertainty]. </nowiki> 
-** <nowiki># {takesValue, isNumeric, unitClass=time} [implies that the temporal uncertainty is a uniform distribution with the amount of time provided, extending on both side. E.g. "0.5 s" specifies a 1-second range centered at the end in which the event is assumed to have occurred.</nowiki> 
-** Standard deviation <nowiki>{requireChild} [implies that the distribution of temporal uncertainty is Gaussian with the provided standard deviation]</nowiki> 
+** <nowiki># {takesValue, isNumeric, unitClass=time} [implies that the temporal uncertainty is a uniform distribution with the amount of time provided, extending on both side. E.g. "0.5 s" specifies a 1-second range centered at event latency.</nowiki> 
+** Standard deviation <nowiki>{requireChild} [implies that the distribution of temporal uncertainty is Gaussian with the provided standard deviation (in seconds)]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=time}
 * Presentation fraction <nowiki>{requireChild} [the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
 ** <nowiki># {takesValue, isNumeric}</nowiki> 
