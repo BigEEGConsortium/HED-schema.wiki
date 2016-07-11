@@ -837,9 +837,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Excited 
 *** Neutral 
 
-'''Custom ''' <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
-
-
 
 '''Experiment context ''' <nowiki>{requireChild, extensionAllowed} [Describes the context of the whole experiment or large portions of it and also includes tags that are common across all events]</nowiki> 
 * <nowiki># {takesValue} [Add common tags across all stimuli/ and/or responses here if all experimental events share /State/Drowsy, you can place it here instead of tagging each event individually ]</nowiki> 
@@ -881,6 +878,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Default units are meters]</nowiki> 
 * Real world 
 * Virtual world 
+
+'''Custom ''' <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
 
 '''HED  '''  <nowiki> {requireChild} [Hierarchical Event Descriptor]</nowiki> 
 * <nowiki># {takesValue, isNumeric} [HED specification version number: normally there is no need to specify the version number in the HED string since it will be matched by default to the most recent compliant version, but this tag can be used to specify the exact HED version the HED string was based on.]</nowiki> 
