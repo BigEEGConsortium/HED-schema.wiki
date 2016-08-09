@@ -2,7 +2,7 @@ HED version: 2.3.5
 
 Changelog
 * 8/4/2016: Added Attribute/Participant indication tag.
-* 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (but it may not have by the subject).
+* 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (butin it may not have by the subject).
 * 6/22/2016: Added Attribute/Temporal uncertainty tag along with its child nodes. Also required a child for Attribute/Presentation fraction tag.
 * 6/16/2016: Added sleep stages.
 * 5/23/2016: Added more description to Attribute/Probability, allowing text values like 'low' and 'high'  in addition to numerical values between 0 and 1.
@@ -518,7 +518,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Presentation fraction <nowiki>{requireChild} [the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
 ** <nowiki># {takesValue, isNumeric}</nowiki>
 * Intended effect <nowiki>[This tag is to be grouped with Participant/Effect/Cognitive to specify the intended cognitive effect (of the experimenter). This is to differentiate the resulting group with Participant/Effect which specifies the actual effect on the participant. For example, in an RSVP experiment if an image is intended to be perceived as a target, (Participant/Effect/Cognitive/Target, Attribute/Intended effect) group is added. If the image was perceived by the subject as a target (e.g. they pressed a button to indicate so), then the tag Participant/Effect/Cognitive/Target is also added: Participant/Effect/Cognitive/Target, (Participant/Effect/Cognitive/Target, Attribute/Intended effect).. otherwise the Participant/Effect/Cognitive/Target tag is not included outside of the group.</nowiki>
-* Participant indication<nowiki> This tagis placed in events of type Event/Category/Participant response and grouped with Participant/Effect/Cognitive/.. tags to specify the type of cognitive effect the participant has experienced. For example, in an RSVP paradigm, the subject can indicate the detection of a target with a button press. The HED string associated with this button press must include (Attribute/Participant indication, Participant/Effect/Cognitive/Target,...)</nowiki>
+* Participant indication <nowiki> [This tag is placed in events of type Event/Category/Participant response and grouped with Participant/Effect/Cognitive/.. tags to specify the type of cognitive effect the participant has experienced. For example, in an RSVP paradigm, the subject can indicate the detection of a target with a button press. The HED string associated with this button press must include (Attribute/Participant indication, Participant/Effect/Cognitive/Target,...)</nowiki>
 * Path <nowiki>{requireChild}</nowiki> 
 ** Velocity  <nowiki>[Use Attribute/Onset or Attribute/Offset to specify onset or offset]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=speed} [Numeric value with default units of m-per-s]</nowiki> 
