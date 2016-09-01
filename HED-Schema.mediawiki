@@ -1,9 +1,9 @@
-HED version: 2.3.6
+HED version: 3.0.0
 
 Changelog
-* 9/1/2016: Added Eyes open/Keep,Eyes close/Keep . Added Action/Make fist Action/Curl toes.
+* 9/1/2016: Added Eyes open/Keep,Eyes close/Keep. Added Action/Make fist Action/Curl toes. MAJOR: moved Participant action/... from Event/Category/Experiment control/Activity to under Attribute. This is a backward incompatible change.
 * 8/4/2016: Added Attribute/Participant indication tag.
-* 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (butin it may not have by the subject).
+* 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (but it may not have by the subject).
 * 6/22/2016: Added Attribute/Temporal uncertainty tag along with its child nodes. Also required a child for Attribute/Presentation fraction tag.
 * 6/16/2016: Added sleep stages.
 * 5/23/2016: Added more description to Attribute/Probability, allowing text values like 'low' and 'high'  in addition to numerical values between 0 and 1.
@@ -82,12 +82,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Task  
 **** <nowiki># {takesValue} [Label here]</nowiki> 
 *** Activity <nowiki>[Experiment-specific actions such as moving a piece in a chess game]</nowiki> 
-**** Participant action <nowiki>[Actions such as moving a chess piece]</nowiki> 
-***** Correct 
-***** Time out 
-****** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
-***** Incorrect <nowiki>[Wrong choice but not time out]</nowiki> 
-***** Inappropriate <nowiki>[A choice that is not allowed such as moving a chess piece to a location it should not go based on game rules]</nowiki> 
 *** Synchronization <nowiki>[An event used for synchronizing data streams]</nowiki> 
 **** Display refresh 
 **** Trigger 
@@ -290,6 +284,20 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** LED <nowiki>[Stimulus is turning on/off one or a few LEDs]</nowiki> 
 
 '''Attribute ''' {requireChild} 
+* Onset <nowiki>[Default]</nowiki> 
+* Offset
+* State ID <nowiki>{requireChild} [This is used to identify a group of events that are changing the state of a variable where the onset means the offset of any other and a change in the state]</nowiki>
+** # <nowiki>{takesValue} [ID which could be a number or any string]</nowiki> 
+* Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
+* Participant action <nowiki>[Actions such as moving a chess piece]</nowiki> 
+** Correct 
+** Time out 
+*** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
+** Incorrect <nowiki>[Wrong choice but not time out]</nowiki> 
+** Inappropriate <nowiki>[A choice that is not allowed such as moving a chess piece to a location it should not go based on game rules]</nowiki>
+* Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
+** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
+* Peak <nowiki>[Peak velocity or  acceleration or jerk]</nowiki>
 * Object side <nowiki>{requireChild} [Could be the left,  right, or both sides of a person or a vehicle]</nowiki> 
 ** Reference object ID  <nowiki>{requireChild,predicateType=propertyOf}[Place object ID after this]</nowiki> 
 *** <nowiki># {takesValue}</nowiki> 
@@ -304,15 +312,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Passenger side <nowiki>[Side of a car]</nowiki> 
 ** Driver side <nowiki>[Side of a car]</nowiki> 
 ** Bow <nowiki>[Front of a ship]</nowiki> 
-** Stern <nowiki>[Back of the ship]</nowiki> 
-* Onset <nowiki>[Default]</nowiki> 
-* Offset 
-* Peak <nowiki>[Peak velocity or  acceleration or jerk]</nowiki> 
-* State ID <nowiki>{requireChild} [This is used to identify a group of events that are changing the state of a variable where the onset means the offset of any other and a change in the state]</nowiki> 
-** <nowiki># {takesValue} [ID which could be a number or any string]</nowiki> 
-* Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
-* Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
-** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki> 
+** Stern <nowiki>[Back of the ship]</nowiki>
 * Direction <nowiki>{requireChild} [Coordinate system is inferred from Attribute/Location. To specify a vector combine subnodes with number --- for example Attribute/Top/10, Attribute/Direction/Left/5 to create a vector with coordinates 10 and 5]</nowiki> 
 ** Top <nowiki> [Combine Attribute/Direction/Top and Attribute/Direction/Left to mean the upper left]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=angle, unitClass=physicalLength, unitClass=pixels}</nowiki> 
