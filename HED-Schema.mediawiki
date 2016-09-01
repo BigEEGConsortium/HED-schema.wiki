@@ -576,7 +576,12 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Eye fixation 
 * Eye blink 
 * Eye close <nowiki>[Close eyes and keep closed for more than approximately 0.1 s]</nowiki> 
-* <nowiki>Eye open [Open eyes and keep open for more than approximately 0.1 s]</nowiki> 
+** Keep <nowiki>[Keep the eye closed. If a value is provided it indicates the duration for this.]</nowiki> 
+*** # <nowiki>[the duration (by default in seconds) that they keep their eye closed.]{takesValue, isNumeric, unitClass=time}</nowiki>
+* Eye open <nowiki>[Open eyes and keep open for more than approximately 0.1 s]</nowiki>
+** Keep <nowiki>[Keep the eye open. If a value is provided it indicates the duration for this.]</nowiki> 
+*** # <nowiki>[the duration (by default in seconds) that they keep their eye open.]{takesValue, isNumeric, unitClass=time}</nowiki>
+*** With blinking <nowiki>[Default. Allow blinking during the eye-open period.]</nowiki>
 * Turn <nowiki>[Change in direction of movement or orientation. This includes both turn during movement on a path and also rotations such as head turns]</nowiki> 
 * Point 
 * Push 
