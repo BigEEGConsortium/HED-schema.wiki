@@ -1,7 +1,7 @@
-HED version: 2.3.5
+HED version: 2.3.6
 
 Changelog
-* 9/1/2016: Added Eyes open [or clsoed]/Keep. Added Action/Make fist.
+* 9/1/2016: Added Eyes open [or closed]/Keep. Added Action/Make fist.
 * 8/4/2016: Added Attribute/Participant indication tag.
 * 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (butin it may not have by the subject).
 * 6/22/2016: Added Attribute/Temporal uncertainty tag along with its child nodes. Also required a child for Attribute/Presentation fraction tag.
