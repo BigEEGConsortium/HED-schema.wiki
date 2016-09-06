@@ -1,6 +1,7 @@
-HED version: 3.0.0
+HED version: 3.0.1
 
 Changelog
+* 6/9/2016 Added back Experiment control/Activity/Participant action.
 * 9/1/2016: Added Eyes open/Keep,Eyes close/Keep. Added Action/Make fist Action/Curl toes. MAJOR: moved Participant action/... from Event/Category/Experiment control/Activity to under Attribute/Activity judgment/. This is a backward incompatible change.
 * 8/4/2016: Added Attribute/Participant indication tag.
 * 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (but it may not have by the subject).
@@ -82,6 +83,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Task  
 **** <nowiki># {takesValue} [Label here]</nowiki> 
 *** Activity <nowiki>[Experiment-specific actions such as moving a piece in a chess game]</nowiki> 
+**** Participant action
 *** Synchronization <nowiki>[An event used for synchronizing data streams]</nowiki> 
 **** Display refresh 
 **** Trigger 
@@ -289,7 +291,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * State ID <nowiki>{requireChild} [This is used to identify a group of events that are changing the state of a variable where the onset means the offset of any other and a change in the state]</nowiki>
 ** # <nowiki>{takesValue} [ID which could be a number or any string]</nowiki> 
 * Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
-* Action judgment<nowiki>[External judgment (assumed to be ground truth, e.g. from an experiment control software or an annotator) about participant actions such as answering a question, failing to answer in time, etc.]</nowiki> 
+* Action judgment <nowiki>[External judgment (assumed to be ground truth, e.g. from an experiment control software or an annotator) about participant actions such as answering a question, failing to answer in time, etc.]</nowiki> 
 ** Correct 
 ** Time out 
 *** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
