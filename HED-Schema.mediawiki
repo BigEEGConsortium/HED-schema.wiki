@@ -1,6 +1,7 @@
-HED version: 3.0.1
+HED version: 3.0.2
 
 Changelog
+* 6/9/2016: Added Attribute/Imagined
 * 6/9/2016 Added back Experiment control/Activity/Participant action.
 * 9/1/2016: Added Eyes open/Keep,Eyes close/Keep. Added Action/Make fist Action/Curl toes. MAJOR: moved Participant action/... from Event/Category/Experiment control/Activity to under Attribute/Activity judgment/. This is a backward incompatible change.
 * 8/4/2016: Added Attribute/Participant indication tag.
@@ -288,6 +289,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 '''Attribute ''' {requireChild} 
 * Onset <nowiki>[Default]</nowiki> 
 * Offset
+* Imagined <nowiki>This is used to identity that the (sub)event only happened in participant's imagination, e.g.  imagined movements in motor imagery paradigms.]</nowiki>
 * State ID <nowiki>{requireChild} [This is used to identify a group of events that are changing the state of a variable where the onset means the offset of any other and a change in the state]</nowiki>
 ** # <nowiki>{takesValue} [ID which could be a number or any string]</nowiki> 
 * Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
