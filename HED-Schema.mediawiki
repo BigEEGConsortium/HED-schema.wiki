@@ -1,8 +1,9 @@
-HED version: 3.0.2
+HED version: 3.0.3
 
 Changelog
-* 6/9/2016: Added Attribute/Imagined
-* 6/9/2016 Added back Experiment control/Activity/Participant action.
+* 9/8/2016: Added Attribute/Action judgment/Indeterminent.
+* 9/6/2016: Added Attribute/Imagined
+* 9/6/2016 Added back Experiment control/Activity/Participant action.
 * 9/1/2016: Added Eyes open/Keep,Eyes close/Keep. Added Action/Make fist Action/Curl toes. MAJOR: moved Participant action/... from Event/Category/Experiment control/Activity to under Attribute/Activity judgment/. This is a backward incompatible change.
 * 8/4/2016: Added Attribute/Participant indication tag.
 * 7/21/2016: Added Attribute/Intended effect tag. This can be used e.g. to specify an image in an RSVP experiment where it was intended to be perceived as a target (but it may not have by the subject).
@@ -295,9 +296,10 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
 * Action judgment <nowiki>[External judgment (assumed to be ground truth, e.g. from an experiment control software or an annotator) about participant actions such as answering a question, failing to answer in time, etc.]</nowiki> 
 ** Correct 
+** Incorrect <nowiki>[Wrong choice but not time out]</nowiki> 
+** Indeterminate <nowiki>[It cannot be determined that the action was correct or incorrect.]</nowiki> 
 ** Time out 
 *** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
-** Incorrect <nowiki>[Wrong choice but not time out]</nowiki> 
 ** Inappropriate <nowiki>[A choice that is not allowed such as moving a chess piece to a location it should not go based on game rules]</nowiki>
 * Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
