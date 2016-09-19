@@ -2,7 +2,7 @@ HED version: 3.0.3
 
 Changelog
 * 9/19/2016 Typo in Custom tag description fixed.
-* 9/8/2016: Added Attribute/Action judgment/Indeterminent.
+* 9/8/2016: Added Attribute/Action judgment/Indeterminate.
 * 9/6/2016: Added Attribute/Imagined
 * 9/6/2016 Added back Experiment control/Activity/Participant action.
 * 9/1/2016: Added Eyes open/Keep,Eyes close/Keep. Added Action/Make fist Action/Curl toes. MAJOR: moved Participant action/... from Event/Category/Experiment control/Activity to under Attribute/Activity judgment/. This is a backward incompatible change.
