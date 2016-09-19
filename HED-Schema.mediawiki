@@ -1,6 +1,7 @@
 HED version: 3.0.3
 
 Changelog
+* 9/19/2016 Typo in Custom tag description fixed.
 * 9/8/2016: Added Attribute/Action judgment/Indeterminent.
 * 9/6/2016: Added Attribute/Imagined
 * 9/6/2016 Added back Experiment control/Activity/Participant action.
@@ -900,7 +901,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Real world 
 * Virtual world 
 
-'''Custom ''' <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. Uou can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
+'''Custom ''' <nowiki>{requireChild} [This node can be used to organize events in an alternative (parallel) hierarchy. You can define your custom tags and hierarchies without any restriction under this node. These tags will still be matched to each other as for example  /Custom/Dance/Waltz is considered a subtype of /Custom/DanceExample.]</nowiki> 
 
 '''HED  '''  <nowiki> {requireChild} [Hierarchical Event Descriptor]</nowiki> 
 * <nowiki># {takesValue, isNumeric} [HED specification version number: normally there is no need to specify the version number in the HED string since it will be matched by default to the most recent compliant version, but this tag can be used to specify the exact HED version the HED string was based on.]</nowiki> 
