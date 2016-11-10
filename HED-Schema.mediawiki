@@ -1,7 +1,8 @@
-HED version: 3.0.3
+HED version: 4.0.0
 
 Changelog
-* 9/19/2016 Typo in Custom tag description fixed.
+* 11/10/2016, v. 4.0.0: changed "Event/Sequence group id" to "Event/Group ID". Added "Paradigm/Instructed movement", "Attribute/Response start delay" and "Attribute/Response end delay".
+* 9/19/2016: Typo in Custom tag description fixed.
 * 9/8/2016: Added Attribute/Action judgment/Indeterminate.
 * 9/6/2016: Added Attribute/Imagined
 * 9/6/2016 Added back Experiment control/Activity/Participant action.
@@ -99,7 +100,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Setup 
 **** Parameters <nowiki>{predicateType=propertyOf}</nowiki> 
 ***** <nowiki># {takesValue} [Experiment parameters in some a string. Do not used quotes.]</nowiki> 
-* Sequence group ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies a group of events associated with each other such as an answer to a question that is possibly interleaved by other events.]</nowiki> 
+* ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies an event instance from all others in the recording (a UUID is strongly preferred).]</nowiki> 
+** <nowiki># {takesValue} [ID of the group] </nowiki>
+* Group ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies a group of events associated with each other.]</nowiki> 
 ** <nowiki># {takesValue} [ID of the group] </nowiki> 
 * Duration <nowiki>{requireChild, predicateType=propertyOf} [An offset that is implicit after duration time passed from the onset]</nowiki> 
 ** <nowiki># {takesValue, isNumeric, unitClass=time}</nowiki> 
@@ -302,6 +305,10 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Time out 
 *** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
 ** Inappropriate <nowiki>[A choice that is not allowed such as moving a chess piece to a location it should not go based on game rules]</nowiki>
+* Response start delay <nowiki>[The time interval between this (stimulus) event and the start of the response event specified, usually by grouping with the event ID of the response start event.]</nowiki>
+** <nowiki># takesValue, unitClass=time}
+* Response end delay <nowiki>[The time interval between this (stimulus) event and the end of the response event specified, usually by grouping with the event ID of the response end event.]</nowiki>
+** <nowiki># takesValue, unitClass=time}
 * Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
 * Peak <nowiki>[Peak velocity or  acceleration or jerk]</nowiki>
@@ -1019,7 +1026,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Heat stimulation 
 * Hooper visual organization test 
 * Imagined movement 
-* Imagined objects-scenes 
+* Imagined objects-scenes
+* Instructed movement
 * Immediate recall test 
 * Inductive reasoning aptitude 
 * International affective picture system 
