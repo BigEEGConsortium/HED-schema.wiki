@@ -101,7 +101,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 **** Parameters <nowiki>{predicateType=propertyOf}</nowiki> 
 ***** <nowiki># {takesValue} [Experiment parameters in some a string. Do not used quotes.]</nowiki> 
 * ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies an event instance from all others in the recording (a UUID is strongly preferred).]</nowiki> 
-** <nowiki># {takesValue} [ID of the group] </nowiki>
+** <nowiki># {takesValue} [ID of the event] </nowiki>
 * Group ID <nowiki>{predicateType=propertyOf} [A number or string label that uniquely identifies a group of events associated with each other.]</nowiki> 
 ** <nowiki># {takesValue} [ID of the group] </nowiki> 
 * Duration <nowiki>{requireChild, predicateType=propertyOf} [An offset that is implicit after duration time passed from the onset]</nowiki> 
@@ -306,9 +306,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Missed <nowiki>[Participant failed or could not have perceived the instruction due to their eyes being off-screen or a similar reason. Not easy to deduce this but it is possible]</nowiki> 
 ** Inappropriate <nowiki>[A choice that is not allowed such as moving a chess piece to a location it should not go based on game rules]</nowiki>
 * Response start delay <nowiki>[The time interval between this (stimulus) event and the start of the response event specified, usually by grouping with the event ID of the response start event.]</nowiki>
-** <nowiki># takesValue, unitClass=time}
+** <nowiki># {takesValue, unitClass=time}</nowiki>
 * Response end delay <nowiki>[The time interval between this (stimulus) event and the end of the response event specified, usually by grouping with the event ID of the response end event.]</nowiki>
-** <nowiki># takesValue, unitClass=time}
+** <nowiki># {takesValue, unitClass=time}</nowiki>
 * Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
 * Peak <nowiki>[Peak velocity or  acceleration or jerk]</nowiki>
