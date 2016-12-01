@@ -1,6 +1,7 @@
-HED version: 4.0.0
+HED version: 4.0.1
 
 Changelog
+* 12/1/2016, v. 4.0.1: added Blink action and attributes.
 * 11/10/2016, v. 4.0.0: changed "Event/Sequence group id" to "Event/Group ID". Added "Paradigm/Instructed movement", "Attribute/Response start delay" and "Attribute/Response end delay".
 * 9/19/2016: Typo in Custom tag description fixed.
 * 9/8/2016: Added Attribute/Action judgment/Indeterminate.
@@ -423,6 +424,13 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=intensity} [in dB]</nowiki> 
 ** Ramp up <nowiki>[Increasing in amplitude]</nowiki> 
 ** Ramp down <nowiki>[Decreasing in amplitude]</nowiki> 
+* Blink
+** Time shut <nowiki>The amount of time the eyelid remains closed (typically measured as 90% of the blink amplitude) [in seconds].{requireChild}</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time}</nowiki> 
+** PAVR <nowiki>Amplitude-Velocity ratio [in centoseconds]{requireChild}</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
+** NAVR <nowiki>Negative Amplitude-Velocity ratio [in centoseconds]{requireChild}</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
 * Visual <nowiki>{requireChild}</nowiki> 
 ** Bistable 
 ** Background 
@@ -594,6 +602,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Eye saccade <nowiki> [Use Attribute/Peak for the middle of saccade and Attribute/Onset for the start of a saccade]</nowiki> 
 * Eye fixation 
 * Eye blink 
+** Max <nowiki>[The time at which the eyelid is the most closed.]</nowiki> 
 * Eye close <nowiki>[Close eyes and keep closed for more than approximately 0.1 s]</nowiki> 
 ** Keep <nowiki>[Keep the eye closed. If a value is provided it indicates the duration for this.]</nowiki> 
 *** # <nowiki>[the duration (by default in seconds) that they keep their eye closed.]{takesValue, isNumeric, unitClass=time}</nowiki>
@@ -1185,7 +1194,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * time <nowiki>{default=s}</nowiki> 
 ** s 
 ** second 
-** seconds 
+** seconds
+** centoseconds
 ** hour:min 
 ** day 
 ** days 
