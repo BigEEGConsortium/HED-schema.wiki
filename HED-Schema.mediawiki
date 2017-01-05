@@ -1,6 +1,7 @@
-HED version: 4.0.1
+HED version: 4.0.2
 
 Changelog
+* 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
 * 12/1/2016, v. 4.0.1: added Blink action and attributes.
 * 11/10/2016, v. 4.0.0: changed "Event/Sequence group id" to "Event/Group ID". Added "Paradigm/Instructed movement", "Attribute/Response start delay" and "Attribute/Response end delay".
 * 9/19/2016: Typo in Custom tag description fixed.
@@ -502,9 +503,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Sentence 
 **** Full 
 **** Partial 
-**** <nowiki># {takesValue} [Actual sentences]</nowiki> 
-*** Paragraph 
 **** <nowiki># {takesValue} [Actual sentence]</nowiki> 
+*** Paragraph 
+**** <nowiki># {takesValue} [Actual paragraph]</nowiki> 
 *** Story <nowiki>[Multiple paragraphs making a detailed account]</nowiki> 
 ** Family <nowiki>{predicateType=passThrough}</nowiki> 
 *** Asian <nowiki>{extensionAllowed}</nowiki> 
