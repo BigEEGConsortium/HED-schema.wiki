@@ -1,6 +1,7 @@
-HED version: 4.0.2
+HED version: 4.0.3
 
 Changelog
+* 1/31/2017, v 4.0.3: added Attribute/Condition.
 * 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
 * 12/1/2016, v. 4.0.1: added Blink action and attributes.
 * 11/10/2016, v. 4.0.0: changed "Event/Sequence group id" to "Event/Group ID". Added "Paradigm/Instructed movement", "Attribute/Response start delay" and "Attribute/Response end delay".
@@ -300,6 +301,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * State ID <nowiki>{requireChild} [This is used to identify a group of events that are changing the state of a variable where the onset means the offset of any other and a change in the state]</nowiki>
 ** # <nowiki>{takesValue} [ID which could be a number or any string]</nowiki> 
 * Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
+** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
+* Condition <nowiki>{requireChild} [Task condition (i.e. subtask) as defined in Cognitive Atlas]</nowiki>
+** # <nowiki>{takesValue} [the condition]</nowiki> 
 * Action judgment <nowiki>[External judgment (assumed to be ground truth, e.g. from an experiment control software or an annotator) about participant actions such as answering a question, failing to answer in time, etc.]</nowiki> 
 ** Correct 
 ** Incorrect <nowiki>[Wrong choice but not time out]</nowiki> 
@@ -312,7 +316,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Response end delay <nowiki>[The time interval between this (stimulus) event and the end of the response event specified, usually by grouping with the event ID of the response end event.]</nowiki>
 ** <nowiki># {takesValue, unitClass=time}</nowiki>
 * Social <nowiki>[Involving interactions among multiple agents such as humans or dogs or robots]</nowiki> 
-** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
 * Peak <nowiki>[Peak velocity or  acceleration or jerk]</nowiki>
 * Object side <nowiki>{requireChild} [Could be the left,  right, or both sides of a person or a vehicle]</nowiki> 
 ** Reference object ID  <nowiki>{requireChild,predicateType=propertyOf}[Place object ID after this]</nowiki> 
