@@ -1,6 +1,7 @@
-HED version: 4.0.3
+HED version: 4.0.4
 
 Changelog
+* 2/2/2017, v 4.0.4: moved Height and Width from Experiment/Context/Fixed screen/ to under Attribute/
 * 1/31/2017, v 4.0.3: added Attribute/Condition.
 * 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
 * 12/1/2016, v. 4.0.1: added Blink action and attributes.
@@ -411,6 +412,10 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Size <nowiki>{requireChild}</nowiki> 
 ** Length<nowiki>{requireChild}</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [In meters or other units of length ]</nowiki> 
+** Width
+*** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} </nowiki><nowiki>[in meters]</nowiki> 
+** Height
+*** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Default units are meters]</nowiki> 
 ** Area <nowiki>{requireChild}</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=area}</nowiki> 
 ** Volume <nowiki>{requireChild}</nowiki> 
@@ -914,10 +919,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels] </nowiki> 
 ** Height resolution 
 *** <nowiki># {takesValue, isNumeric, unitClass=pixels} [Default units are  pixels ]</nowiki> 
-** Width  
-*** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} </nowiki><nowiki>[in meters]</nowiki> 
-** Height 
-*** <nowiki># {takesValue, isNumeric, unitClass=physicalLength} [Default units are meters]</nowiki> 
 * Real world 
 * Virtual world 
 
