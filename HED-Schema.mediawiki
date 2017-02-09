@@ -1,6 +1,7 @@
-HED version: 4.0.4
+HED version: 4.0.5
 
 Changelog
+* 2/9/2017, v 4.0: added Paradigm/ID screening tag and moved language n-back under n-back paradigm.
 * 2/2/2017, v 4.0.4: moved Height and Width from Experiment/Context/Fixed screen/ to under Attribute/
 * 1/31/2017, v 4.0.3: added Attribute/Condition.
 * 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
@@ -1033,7 +1034,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Glasgow coma scale 
 * Go-no-go task 
 * Grasping task 
-* Gray oral reading test - 4 
+* Gray oral reading test - 4
+* ID screening <nowiki> [Visual examination of multiple fields of an ID or document to detect invalid or suspicious fields. For example at a security checkpoint.]</nowiki>
 * Haptic illusion task 
 * Hayling sentence completion test 
 * Heat sensitization-adaptation 
@@ -1055,7 +1057,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Keep-track task 
 * Letter comparison 
 * Letter fluency test 
-* Letter n-back task 
 * Letter naming task 
 * Letter number sequencing 
 * Lexical decision task 
@@ -1077,6 +1078,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Motor sequencing task 
 * Music comprehension-production 
 * N-back task 
+** Letter n-back task 
 * Naming 
 ** Covert 
 ** Overt 
@@ -1091,7 +1093,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Oddball discrimination paradigm 
 ** Auditory oddball paradigm 
 ** Visual oddball paradigm 
-*** Rapid Serial Visual Presentation 
+*** Rapid serial visual presentation 
 * Oddball task 
 * Olfactory monitor-discrimination 
 * Operation span task 
@@ -1120,6 +1122,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Pseudoword naming task 
 * Pursuit rotor task 
 * Pyramids and palm trees task 
+* Perturbed driving
 * Rapid automatized naming test 
 * Rapid serial object transformation 
 * Reading (Covert) 
