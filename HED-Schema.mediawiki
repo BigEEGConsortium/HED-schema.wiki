@@ -1,7 +1,7 @@
 HED version: 4.0.5
 
 Changelog
-* 2/9/2017, v 4.0: added Paradigm/ID screening tag and moved language n-back under n-back paradigm.
+* 2/9/2017, v 4.0: added Paradigm/ID screening tag and moved language n-back under n-back paradigm. Also moved Flickering/rate to Attribute/Temporal rate.
 * 2/2/2017, v 4.0.4: moved Height and Width from Experiment/Context/Fixed screen/ to under Attribute/
 * 1/31/2017, v 4.0.3: added Attribute/Condition.
 * 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
@@ -290,8 +290,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ****** Stick figure 
 ****** Outline 
 ***** Flickering 
-****** Rate <nowiki>{predicateType=propertyOf}</nowiki> 
-******* <nowiki># {takesValue, isNumeric, unitClass=frequency} [In Hz]</nowiki> 
 ***** Steady state 
 *** Real-world 
 *** LED <nowiki>[Stimulus is turning on/off one or a few LEDs]</nowiki> 
@@ -304,6 +302,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** # <nowiki>{takesValue} [ID which could be a number or any string]</nowiki> 
 * Repetition <nowiki>{requireChild} [When the same type of event such as a fixation on the exact same object happens multiple times and it might be necessary to distinguish the first look vs. others]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Number starting from 1 where 1 indicates the first occurrence and 2 indicates the second occurrence]</nowiki>
+* Temporal rate <nowiki>{predicateType=propertyOf}</nowiki> 
+** <nowiki># {takesValue, isNumeric, unitClass=frequency} [In Hz]</nowiki> 
 * Condition <nowiki>{requireChild} [Specifies the value of an independent variable (number of letters, N, in an N-back task) or function of independent variables that is varied or controlled for in the experiment.  This attribute is often specified at the task level and can be associated with specification of an experimental stimulus or an experiment context (e.g. 1-back, 2-back conditions in an N-back task, or changing the target type from faces to houses in a Rapid Serial Visual Presentation, or RSVP, task.)]</nowiki>
 ** # <nowiki>{takesValue} [the condition]</nowiki> 
 * Action judgment <nowiki>[External judgment (assumed to be ground truth, e.g. from an experiment control software or an annotator) about participant actions such as answering a question, failing to answer in time, etc.]</nowiki> 
