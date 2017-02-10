@@ -1035,12 +1035,12 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Go-no-go task 
 * Grasping task 
 * Gray oral reading test - 4
-* ID screening <nowiki> [Visual examination of multiple fields of an ID or document to detect invalid or suspicious fields. For example at a security checkpoint.]</nowiki>
 * Haptic illusion task 
 * Hayling sentence completion test 
 * Heat sensitization-adaptation 
 * Heat stimulation 
 * Hooper visual organization test 
+* ID screening <nowiki> [Visual examination of multiple fields of an ID or document to detect invalid or suspicious fields. For example at a security checkpoint.]</nowiki>
 * Imagined movement 
 * Imagined objects-scenes
 * Instructed movement
