@@ -1,7 +1,8 @@
 HED version: 4.0.5
 
 Changelog
-* 2/9/2017, v 4.0: added Paradigm/ID screening tag and moved language n-back under n-back paradigm. Also moved Flickering/rate to Attribute/Temporal rate.
+* 2/16/2017, v 5.0.0: Changed Attribute/Presentation fraction to Attribute/Presentation/Fraction and added a few other attributes under Attribute/Presentation. Removed Participant/Role and and added Attribute/Role.
+* 2/9/2017, v 4.0.5: added Paradigm/ID screening tag and moved language n-back under n-back paradigm. Also moved Flickering/rate to Attribute/Temporal rate.
 * 2/2/2017, v 4.0.4: moved Height and Width from Experiment/Context/Fixed screen/ to under Attribute/
 * 1/31/2017, v 4.0.3: added Attribute/Condition.
 * 1/5/2017, v. 4.0.2: fixed description in Sentence and Paragraph
@@ -294,7 +295,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** Real-world 
 *** LED <nowiki>[Stimulus is turning on/off one or a few LEDs]</nowiki> 
 
-'''Attribute ''' {requireChild} 
+'''Attribute ''' {requireChild, extensionAllowed} 
 * Onset <nowiki>[Default]</nowiki> 
 * Offset
 * Imagined <nowiki>This is used to identity that the (sub)event only happened in participant's imagination, e.g.  imagined movements in motor imagery paradigms.]</nowiki>
@@ -427,7 +428,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** <nowiki># {takesValue, isNumeric} [Numeric value of number of items #]</nowiki> 
 ** <nowiki><=# {takesValue, isNumeric} [Number of items less than or equal to #]</nowiki> 
 ** <nowiki>>=# {takesValue, isNumeric} [Number of items  more than or equal to #]</nowiki> 
-* Auditory <nowiki>{requireChild}</nowiki> 
+* Auditory <nowiki></nowiki> 
 ** Frequency <nowiki>{requireChild}</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=frequency} [In HZ]</nowiki> 
 ** Loudness <nowiki>{requireChild}</nowiki> 
@@ -441,7 +442,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
 ** NAVR <nowiki>Negative Amplitude-Velocity ratio [in centoseconds]{requireChild}</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
-* Visual <nowiki>{requireChild}</nowiki> 
+* Visual <nowiki></nowiki>
 ** Bistable 
 ** Background 
 ** Foreground 
@@ -548,8 +549,11 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** <nowiki># {takesValue, isNumeric, unitClass=time} [implies that the temporal uncertainty is a uniform distribution with the amount of time provided, extending on both side. E.g. "0.5 s" specifies a 1-second range centered at event latency.</nowiki> 
 ** Standard deviation <nowiki>{requireChild} [implies that the distribution of temporal uncertainty is Gaussian with the provided standard deviation (in seconds).]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=time}</nowiki>
-* Presentation fraction <nowiki>{requireChild} [the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
-** <nowiki># {takesValue, isNumeric}</nowiki>
+* Presentation <nowiki>{requireChild}[Attributes associated with visual, auditory, tactile, etc. presentation of an stimulus]</nowiki>
+** Fraction <nowiki>{requireChild} [the fraction of presentation of an Oddball or Expected stimuli to the total number of same-class presentations, e.g. 10% of images in an RSVP being targets] </nowiki> 
+*** <nowiki># {takesValue, isNumeric}</nowiki>
+** Cued <nowiki>[what is presented is cued to the presentation of something else] </nowiki> 
+** Background <nowiki>[presented in the background such as background music, background image, etc.] </nowiki> 
 * Intended effect <nowiki>[This tag is to be grouped with Participant/Effect/Cognitive to specify the intended cognitive effect (of the experimenter). This is to differentiate the resulting group with Participant/Effect which specifies the actual effect on the participant. For example, in an RSVP experiment if an image is intended to be perceived as a target, (Participant/Effect/Cognitive/Target, Attribute/Intended effect) group is added. If the image was perceived by the subject as a target (e.g. they pressed a button to indicate so), then the tag Participant/Effect/Cognitive/Target is also added: Participant/Effect/Cognitive/Target, (Participant/Effect/Cognitive/Target, Attribute/Intended effect). otherwise the Participant/Effect/Cognitive/Target tag is not included outside of the group.]</nowiki>
 * Participant indication <nowiki> [This tag is placed in events of type Event/Category/Participant response and grouped with Participant/Effect/Cognitive/.. tags to specify the type of cognitive effect the participant has experienced. For example, in an RSVP paradigm, the subject can indicate the detection of a target with a button press. The HED string associated with this button press must include (Attribute/Participant indication, Participant/Effect/Cognitive/Target,...)]</nowiki>
 * Path <nowiki>{requireChild}</nowiki> 
@@ -578,7 +582,11 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Association <nowiki>{requireChild}</nowiki> 
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** Same person <nowiki>[Item such as a cup belonging to the participant]</nowiki> 
-* Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki> 
+* Extraneous <nowiki>[Button presses that are not meaningful for example due to intrinsic mechanical causes after a meaningful press]</nowiki>
+* Role <nowiki> {requireChild, extensionAllowed} [The role of the agent (participant, character, AI..)]</nowiki> 
+** Leader 
+** Follower 
+** <nowiki># {takesValue}</nowiki> 
 
 '''Action '''<nowiki>[May or may not be associated with a prior stimulus and can be extended]</nowiki> 
 * Involuntary <nowiki>[Like sneezing or tripping on something or hiccuping]</nowiki> 
@@ -688,10 +696,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 '''Participant''' <nowiki>{predicateType=passThrough}</nowiki> 
 * ID <nowiki>{requireChild, predicateType=propertyOf} [If not given assume 1]</nowiki> 
 ** <nowiki># {takesValue, isNumeric} [Numeric value of an ID]</nowiki> 
-* Role <nowiki> {requireChild, extensionAllowed} [The role of the participant associated with the event such as leader is placed at a lower level for example Participant/Role/Leader] </nowiki> 
-** Leader 
-** Follower 
-** <nowiki># {takesValue}</nowiki> 
 * Effect <nowiki> [How the stimulus effects the participants]</nowiki> 
 ** Cognitive 
 *** Meaningful 
