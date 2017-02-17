@@ -1,4 +1,4 @@
-HED version: 4.0.5
+HED version: 5.0.0
 
 Changelog
 * 2/16/2017, v 5.0.0: Changed Attribute/Presentation fraction to Attribute/Presentation/Fraction and added a few other attributes under Attribute/Presentation. Removed Participant/Role and and added Attribute/Role.
