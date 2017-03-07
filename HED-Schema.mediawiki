@@ -441,9 +441,9 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=time, default=s}</nowiki> 
 ** Duration <nowiki>{requireChild} [Duration of blink, usually the half-height blink duration in seconds taken either from base or zero of EEG signal. For eye-trackers, usually denotes interval when pupil covered by eyelid.]</nowiki>
 ***<nowiki># {takesValue, isNumeric, unitClass=time, default=s}</nowiki> 
-** PAVR <nowiki>Amplitude-Velocity ratio [in centiseconds]{requireChild}</nowiki> 
+** PAVR <nowiki>{requireChild} [Amplitude-Velocity ratio, in centiseconds]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=time, default=centiseconds}</nowiki> 
-** NAVR <nowiki>Negative Amplitude-Velocity ratio [in centiseconds]{requireChild}</nowiki> 
+** NAVR <nowiki>{requireChild} [Negative Amplitude-Velocity ratio, in centiseconds]</nowiki> 
 *** <nowiki># {takesValue, isNumeric, unitClass=time, default=centiseconds}</nowiki> 
 * Visual <nowiki></nowiki>
 ** Bistable 
@@ -1211,6 +1211,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** second 
 ** seconds
 ** centiseconds
+** cs
 ** hour:min 
 ** day 
 ** days 
