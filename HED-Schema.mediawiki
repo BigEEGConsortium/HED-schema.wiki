@@ -1,4 +1,4 @@
-HED version: 5.0.1
+HED version: 5.1.1
 
 Changelog
 * 3/7/2017, v 5.1.1: Added Attribute/Blink/Duration and fixed some issues.
