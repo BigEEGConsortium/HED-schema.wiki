@@ -1,6 +1,7 @@
-HED version: 5.0.0
+HED version: 5.0.1
 
 Changelog
+* 3/7/2017, v 5.1.1: Added Attribute/Blink/Duration and fixed some issues.
 * 2/16/2017, v 5.0.0: Changed Attribute/Presentation fraction to Attribute/Presentation/Fraction and added a few other attributes under Attribute/Presentation. Removed Participant/Role and and added Attribute/Role.
 * 2/9/2017, v 4.0.5: added Paradigm/ID screening tag and moved language n-back under n-back paradigm. Also moved Flickering/rate to Attribute/Temporal rate.
 * 2/2/2017, v 4.0.4: moved Height and Width from Experiment/Context/Fixed screen/ to under Attribute/
@@ -436,12 +437,14 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Ramp up <nowiki>[Increasing in amplitude]</nowiki> 
 ** Ramp down <nowiki>[Decreasing in amplitude]</nowiki> 
 * Blink
-** Time shut <nowiki>The amount of time the eyelid remains closed (typically measured as 90% of the blink amplitude) [in seconds].{requireChild}</nowiki> 
-*** <nowiki># {takesValue, isNumeric, unitClass=time}</nowiki> 
-** PAVR <nowiki>Amplitude-Velocity ratio [in centoseconds]{requireChild}</nowiki> 
-*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
-** NAVR <nowiki>Negative Amplitude-Velocity ratio [in centoseconds]{requireChild}</nowiki> 
-*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centoseconds}</nowiki> 
+** Time shut <nowiki>{requireChild} [The amount of time the eyelid remains closed (typically measured as 90% of the blink amplitude), in seconds.]</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time, default=s}</nowiki> 
+** Duration <nowiki>{requireChild} [Duration of blink, usually the half-height blink duration in seconds taken either from base or zero of EEG signal. For eye-trackers, usually denotes interval when pupil covered by eyelid.]</nowiki>
+***<nowiki># {takesValue, isNumeric, unitClass=time, default=s}</nowiki> 
+** PAVR <nowiki>Amplitude-Velocity ratio [in centiseconds]{requireChild}</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centiseconds}</nowiki> 
+** NAVR <nowiki>Negative Amplitude-Velocity ratio [in centiseconds]{requireChild}</nowiki> 
+*** <nowiki># {takesValue, isNumeric, unitClass=time, default=centiseconds}</nowiki> 
 * Visual <nowiki></nowiki>
 ** Bistable 
 ** Background 
@@ -1207,7 +1210,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** s 
 ** second 
 ** seconds
-** centoseconds
+** centiseconds
 ** hour:min 
 ** day 
 ** days 
