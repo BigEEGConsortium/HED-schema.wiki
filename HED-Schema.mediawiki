@@ -1,6 +1,7 @@
-HED version: 5.1.1
+HED version: 5.2.1
 
 Changelog
+* 3/16/2017: v. 5.2.1: Added Action/Interact, Action/Interact/With human, Action/Take survey, Action/Eye blink/Left base, Left zero, Left half height,  Right half height, Right zero, right base.
 * 3/7/2017, v 5.1.1: Added Attribute/Blink/Duration and fixed some issues.
 * 2/16/2017, v 5.0.0: Changed Attribute/Presentation fraction to Attribute/Presentation/Fraction and added a few other attributes under Attribute/Presentation. Removed Participant/Role and and added Attribute/Role.
 * 2/9/2017, v 4.0.5: added Paradigm/ID screening tag and moved language n-back under n-back paradigm. Also moved Flickering/rate to Attribute/Temporal rate.
@@ -622,8 +623,14 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Hum 
 * Eye saccade <nowiki> [Use Attribute/Peak for the middle of saccade and Attribute/Onset for the start of a saccade]</nowiki> 
 * Eye fixation 
-* Eye blink 
+* Eye blink
+** Left base <nowiki>[The time of the first detectable eyelid movement on closing.]</nowiki>
+** Left zero <nowiki>[The last time at which the EEG/EOG signal crosses zero during eyelid closing.]</nowiki>
+** Left half height <nowiki>[The time at which the EEG/EOG signal reaches half maximum height during eyelid closing.]</nowiki>
 ** Max <nowiki>[The time at which the eyelid is the most closed.]</nowiki> 
+** Right half height <nowiki>[The time at which the EEG/EOG signal reaches half maximum height during eyelid opening.]</nowiki>
+** Right zero <nowiki>[The first time at which the EEG/EOG signal crosses zero during eyelid opening.]</nowiki>
+** Right base <nowiki>[The time of the last detectable eyelid movement on opening.]</nowiki>
 * Eye close <nowiki>[Close eyes and keep closed for more than approximately 0.1 s]</nowiki> 
 ** Keep <nowiki>[Keep the eye closed. If a value is provided it indicates the duration for this.]</nowiki> 
 *** # <nowiki>[the duration (by default in seconds) that they keep their eye closed.]{takesValue, isNumeric, unitClass=time}</nowiki>
@@ -642,9 +649,12 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** To Grab 
 ** To Touch 
 * Course correction <nowiki>[Change the direction of a reach in the middle to adjust for a moving target.]</nowiki> 
+* Interact
+** With human
+* Take survey
 * Stretch <nowiki>[Stretch your body such as when you wake up]</nowiki> 
 * Bend 
-*Deep breath 
+* Deep breath 
 * Laugh 
 * Sigh 
 * Groan 
