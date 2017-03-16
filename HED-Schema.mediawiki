@@ -1,6 +1,6 @@
 HED version: 5.2.1
 
-Changelog
+Changelog 
 * 3/16/2017: v. 5.2.1: Added Action/Interact, Action/Interact/With human, Action/Take survey, Action/Eye blink/Left base, Left zero, Left half height,  Right half height, Right zero, right base.
 * 3/7/2017, v 5.1.1: Added Attribute/Blink/Duration and fixed some issues.
 * 2/16/2017, v 5.0.0: Changed Attribute/Presentation fraction to Attribute/Presentation/Fraction and added a few other attributes under Attribute/Presentation. Removed Participant/Role and and added Attribute/Role.
