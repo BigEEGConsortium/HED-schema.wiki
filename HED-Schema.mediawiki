@@ -360,7 +360,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Forward <nowiki> [Like a car moving forward]</nowiki> 
 ** Backward <nowiki>[Like a car moving backward]</nowiki> 
 * Location {requireChild} <nowiki>[Spot or center of an area. Use Area were you are referring to something with significant extent and emphasizing its boundaries, like a city]</nowiki> 
-*:* <nowiki># {takesValue} [location label]</nowiki> 
+** <nowiki># {takesValue} [location label]</nowiki> 
 ** Screen <nowiki>[Specify displacements from each subnode in pixels or degrees or meters. Specify units such as Attribute/Location/Screen/Top/12 px]</nowiki> 
 *** Center 
 **** <nowiki># {takesValue, isNumeric, unitClass=angle, unitClass=physicalLength, unitClass=pixels}</nowiki> 
