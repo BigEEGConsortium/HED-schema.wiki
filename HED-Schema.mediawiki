@@ -1,7 +1,7 @@
 HED version: 6.0.0
 
 Changelog 
-* 7/13/2017: v. 6.0.0: Replaced XXX in Event/Category/Experimental stimulus/Instruction/XXX with Event/Category/Experimental stimulus plus (Attribute/Instruction, Action/XXX). Moved a number of instructions under Action/. Also added 'Rest eyes open', 'Rest eyes closed' and 'Imagined emotion' paradigms.
+* 7/13/2017: v. 6.0.0: Replaced XXX in Event/Category/Experimental stimulus/Instruction/XXX with Event/Category/Experimental stimulus plus (Attribute/Instruction, Action/XXX). Moved a number of instructions under Action/. Also added 'Rest eyes open', 'Rest eyes closed' and 'Imagined emotion' paradigms. Removed Action/Imagine and instead one should use Attribute/Imagined.
 * 6/22/2017: v. 5.2.3: Added clarification for Attribute/Background (stimuli to be ignored)
 * 3/22/2017: v. 5.2.2: Fixed the missing [ in Attribute/Imagined.
 * 3/16/2017: v. 5.2.1: Added Action/Interact, Action/Interact/With human, Action/Take survey, Action/Eye blink/Left base, Left zero, Left half height,  Right half height, Right zero, right base.
@@ -686,8 +686,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Generate
 * Repeat
 * Hold breath 
-* Breathe 
-* Imagine 
+* Breathe
 * Rest 
 * Count 
 * Move 
