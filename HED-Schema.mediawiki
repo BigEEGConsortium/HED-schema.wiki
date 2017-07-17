@@ -1,6 +1,7 @@
-HED version: 6.0.1
+HED version: 6.0.2
 
 Changelog 
+* 7/17/2017: v. 6.0.2: Added 'Attribute/Object control/Accelerate' and Attribute/Object control/Decelerate'. 
 * 7/14/2017: v. 6.0.1: Replaced 'Item/Natural scene/Arial' with 'Item/Natural scene/Aerial' 
 * 7/13/2017: v. 6.0.0: Replaced XXX in Event/Category/Experimental stimulus/Instruction/XXX with Event/Category/Experimental stimulus plus (Attribute/Instruction, Action/XXX). Moved a number of instructions under Action/. Also added 'Rest eyes open', 'Rest eyes closed' and 'Imagined emotion' paradigms. Removed Action/Imagine and instead one should use Attribute/Imagined.
 * 6/22/2017: v. 5.2.3: Added clarification for Attribute/Background (stimuli to be ignored)
@@ -560,6 +561,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Shift lane 
 ** Cross <nowiki>[Crossing in front of another object such as a vehicle]</nowiki> 
 ** Pass by <nowiki>[Passing by another object or the participant]</nowiki> 
+** Accelerate
+** Decelerate
 * Association <nowiki>{requireChild}</nowiki> 
 ** Another person <nowiki>[Item such as a cup belonging to another person]</nowiki> 
 ** Same person <nowiki>[Item such as a cup belonging to the participant]</nowiki> 
