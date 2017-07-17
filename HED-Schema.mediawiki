@@ -1250,7 +1250,8 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** km3 
 !# end hed 
 
-'''Attribute Definitions:''' 
+'''Attribute Definitions:'''
+* extensionAllowed <nowiki>[users can add (unlimited levels of) child nodes under this tag.]</nowiki> 
 * requireChild  <nowiki>[One of its descendants must be chosen to tag an event.]</nowiki> 
 * takesValue <nowiki>[The tag name is the "#" character, and this character will be replaced with the user's input. The input is a string.] </nowiki> 
 * isNumeric <nowiki>[The tag name is the "#" character, and this character will be replaced with the user's input. The input is numerical.]</nowiki>  
