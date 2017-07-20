@@ -1,6 +1,7 @@
-HED version: 6.0.2
+HED version: 6.0.3
 
 Changelog 
+* 7/20/2017: v. 6.0.3: Removed 'Action observation paradigm' since there is already 'Action observation task'.
 * 7/17/2017: v. 6.0.2: Added 'Attribute/Object control/Accelerate' and Attribute/Object control/Decelerate'. Also added a description for extensionAllowed.
 * 7/14/2017: v. 6.0.1: Replaced 'Item/Natural scene/Arial' with 'Item/Natural scene/Aerial'. 
 * 7/13/2017: v. 6.0.0: Replaced XXX in Event/Category/Experimental stimulus/Instruction/XXX with Event/Category/Experimental stimulus plus (Attribute/Instruction, Action/XXX). Moved a number of instructions under Action/. Also added 'Rest eyes open', 'Rest eyes closed' and 'Imagined emotion' paradigms. Removed Action/Imagine and instead one should use Attribute/Imagined.
@@ -948,7 +949,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 
 '''Paradigm ''' <nowiki>{requireChild, extensionAllowed}[See Tasks in http://www.cognitiveatlas.org/tasks and CogPo definitions of paradigms]</nowiki>   
 * Action imitation task 
-* Action observation paradigm 
 * Action observation task 
 * Acupuncture task 
 * Adult attachment interview 
