@@ -1126,6 +1126,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Passive listening 
 * Passive viewing 
 * Pattern comparison 
+* Perturbed driving
 * Phonological discrimination 
 * Picture naming task 
 * Picture set test 
@@ -1141,7 +1142,6 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Pseudoword naming task 
 * Pursuit rotor task 
 * Pyramids and palm trees task 
-* Perturbed driving
 * Rapid automatized naming test 
 * Rapid serial object transformation 
 * Reading (Covert) 
