@@ -1023,7 +1023,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Divided auditory attention paradigm 
 * Doors and people test 
 * Dot pattern expectancy task 
-* Drawing (Cognitive Atlas Term) 
+* Drawing
 * Drawing paradigm 
 * Dual-task paradigm 
 * Early social communications scales 
@@ -1042,7 +1042,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 ** Simple saccade paradigm 
 * Face monitor-discrimination 
 * Face n-back task 
-* Fagerstrom test for nicotine dependence (Cognitive Atlas Term) 
+* Fagerstrom test for nicotine dependence
 * Film viewing 
 * Finger tapping task 
 * Fixation task 
@@ -1090,7 +1090,7 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 * Memory span test 
 * Mental rotation task 
 * Micturition task 
-* Mini mental state examination (Cognitive Atlas Term) 
+* Mini mental state examination
 * Mirror tracing test 
 * Mismatch negativity paradigm 
 * Mixed gambles task 
