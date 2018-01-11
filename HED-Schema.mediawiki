@@ -1,6 +1,7 @@
-HED version: 6.0.4
+HED version: 6.0.5
 
 Changelog 
+* 1/11/2018: v. 6.0.5: Changed unit class for a number of values from 'velocity' to 'speed'.
 * 8/4/2017: v. 6.0.4: Added 'Machine failure detection task' to paradigms list.
 * 7/20/2017: v. 6.0.3: Removed 'Action observation paradigm' since there is already 'Action observation task'.
 * 7/17/2017: v. 6.0.2: Added 'Attribute/Object control/Accelerate' and Attribute/Object control/Decelerate'. Also added a description for extensionAllowed.
@@ -435,14 +436,14 @@ From version 2.2, HED adheres to http://semver.org/ versioning.
 *** <nowiki># {takesValue, isNumeric, unitClass=angle} [Angle of separation in degrees by default] </nowiki> 
 ** Motion 
 *** Down    
-**** <nowiki># {takesValue, isNumeric, unitClass=velocity} [e.g. 3 degrees-per-second]</nowiki> 
+**** <nowiki># {takesValue, isNumeric, unitClass=speed} [e.g. 3 degrees-per-second]</nowiki> 
 *** Up 
-**** <nowiki># {takesValue, isNumeric, unitClass=velocity} [e.g. 3 degrees-per-second]</nowiki> 
+**** <nowiki># {takesValue, isNumeric, unitClass=speed} [e.g. 3 degrees-per-second]</nowiki> 
 *** Horizontal 
 **** Right   
-***** <nowiki># {takesValue, isNumeric, unitClass=velocity} [e.g. 3 degrees-per-second]</nowiki> 
+***** <nowiki># {takesValue, isNumeric, unitClass=speed} [e.g. 3 degrees-per-second]</nowiki> 
 **** Left 
-***** <nowiki># {takesValue, isNumeric, unitClass=velocity} [e.g. 3 degrees-per-second]</nowiki> 
+***** <nowiki># {takesValue, isNumeric, unitClass=speed} [e.g. 3 degrees-per-second]</nowiki> 
 *** Oblique 
 **** Clock face 
 ***** <nowiki>#  {takesValue, unitClass=time} [For example  4:30]</nowiki> 
